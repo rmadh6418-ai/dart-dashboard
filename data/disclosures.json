@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-11-30 14:31:07",
+  "updated_at": "2026-11-30 15:01:22",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261130800560",
+      "corp_name": "한전KPS",
+      "stock_code": "051600",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261130",
+      "flr_nm": "한전KPS",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "원전·전력인프라",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800560"
+    },
     {
       "rcept_no": "20261130800490",
       "corp_name": "한전기술",
@@ -97,6 +109,42 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800261"
+    },
+    {
+      "rcept_no": "20261130001232",
+      "corp_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "rcept_dt": "20261130",
+      "flr_nm": "한화에어로스페이스",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001232"
+    },
+    {
+      "rcept_no": "20261130001214",
+      "corp_name": "HK이노엔",
+      "stock_code": "195940",
+      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "rcept_dt": "20261130",
+      "flr_nm": "HK이노엔",
+      "rm": "공",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001214"
+    },
+    {
+      "rcept_no": "20261130001206",
+      "corp_name": "CJ ENM",
+      "stock_code": "035760",
+      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "rcept_dt": "20261130",
+      "flr_nm": "CJ ENM",
+      "rm": "공",
+      "market": "KOSDAQ 150",
+      "sector": "엔터·미디어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001206"
     },
     {
       "rcept_no": "20261130001161",
@@ -5953,54 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000500"
-    },
-    {
-      "rcept_no": "20261124000497",
-      "corp_name": "신한지주",
-      "stock_code": "055550",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261124",
-      "flr_nm": "신한지주",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000497"
-    },
-    {
-      "rcept_no": "20261124000496",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261124",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000496"
-    },
-    {
-      "rcept_no": "20261124000487",
-      "corp_name": "SK이노베이션",
-      "stock_code": "096770",
-      "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
-      "rcept_dt": "20261124",
-      "flr_nm": "SK이노베이션",
-      "rm": "정",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000487"
-    },
-    {
-      "rcept_no": "20261124000479",
-      "corp_name": "에코프로비엠",
-      "stock_code": "247540",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261124",
-      "flr_nm": "에코프로",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000479"
     }
   ]
 }
