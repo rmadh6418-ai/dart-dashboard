@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:01:18",
+  "updated_at": "2026-11-30 11:31:00",
   "total_count": 500,
   "disclosures": [
     {
@@ -49,6 +49,78 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800261"
+    },
+    {
+      "rcept_no": "20261130000712",
+      "corp_name": "삼성중공업",
+      "stock_code": "010140",
+      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "rcept_dt": "20261130",
+      "flr_nm": "삼성중공업",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000712"
+    },
+    {
+      "rcept_no": "20261130000688",
+      "corp_name": "삼성에스디에스",
+      "stock_code": "018260",
+      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "rcept_dt": "20261130",
+      "flr_nm": "삼성에스디에스",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000688"
+    },
+    {
+      "rcept_no": "20261130000675",
+      "corp_name": "코리안리",
+      "stock_code": "003690",
+      "report_nm": "[기재정정]분기보고서 (2026.09)",
+      "rcept_dt": "20261130",
+      "flr_nm": "코리안리",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "손해보험",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000675"
+    },
+    {
+      "rcept_no": "20261130000632",
+      "corp_name": "두산테스나",
+      "stock_code": "131970",
+      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "rcept_dt": "20261130",
+      "flr_nm": "두산테스나",
+      "rm": "공",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000632"
+    },
+    {
+      "rcept_no": "20261130000612",
+      "corp_name": "삼성SDI",
+      "stock_code": "006400",
+      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "rcept_dt": "20261130",
+      "flr_nm": "삼성SDI",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000612"
+    },
+    {
+      "rcept_no": "20261130000607",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261130",
+      "flr_nm": "심지혜",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000607"
     },
     {
       "rcept_no": "20261130000580",
@@ -5929,78 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000223"
-    },
-    {
-      "rcept_no": "20261124000219",
-      "corp_name": "HMM",
-      "stock_code": "011200",
-      "report_nm": "[기재정정]의결권대리행사권유참고서류",
-      "rcept_dt": "20261124",
-      "flr_nm": "HMM",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000219"
-    },
-    {
-      "rcept_no": "20261124000212",
-      "corp_name": "HMM",
-      "stock_code": "011200",
-      "report_nm": "[기재정정]주주총회소집공고",
-      "rcept_dt": "20261124",
-      "flr_nm": "HMM",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000212"
-    },
-    {
-      "rcept_no": "20261124000188",
-      "corp_name": "HD현대중공업",
-      "stock_code": "329180",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261124",
-      "flr_nm": "주원호",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000188"
-    },
-    {
-      "rcept_no": "20261124000173",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261124",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000173"
-    },
-    {
-      "rcept_no": "20261124000160",
-      "corp_name": "HD현대중공업",
-      "stock_code": "329180",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261124",
-      "flr_nm": "여용화",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000160"
-    },
-    {
-      "rcept_no": "20261124000157",
-      "corp_name": "HD현대중공업",
-      "stock_code": "329180",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261124",
-      "flr_nm": "여용화",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000157"
     }
   ]
 }
