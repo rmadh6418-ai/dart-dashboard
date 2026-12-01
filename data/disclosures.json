@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 12:01:10",
+  "updated_at": "2026-12-01 12:31:19",
   "total_count": 500,
   "disclosures": [
     {
@@ -49,6 +49,18 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800011"
+    },
+    {
+      "rcept_no": "20261201000136",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "flr_nm": "이기조",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000136"
     },
     {
       "rcept_no": "20261201000123",
@@ -5989,18 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125900597"
-    },
-    {
-      "rcept_no": "20261125900489",
-      "corp_name": "파크시스템스",
-      "stock_code": "140860",
-      "report_nm": "기업설명회(IR)개최              ",
-      "rcept_dt": "20261125",
-      "flr_nm": "파크시스템스",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125900489"
     }
   ]
 }
