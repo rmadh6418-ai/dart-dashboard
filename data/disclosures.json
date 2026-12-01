@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-01 16:30:58",
+  "updated_at": "2026-12-01 17:01:46",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261201900705",
+      "corp_name": "에코프로에이치엔",
+      "stock_code": "383310",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261201",
+      "flr_nm": "에코프로에이치엔",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900705"
+    },
     {
       "rcept_no": "20261201900591",
       "corp_name": "보로노이",
@@ -37,6 +49,30 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900532"
+    },
+    {
+      "rcept_no": "20261201800688",
+      "corp_name": "기아",
+      "stock_code": "000270",
+      "report_nm": "최대주주등소유주식변동신고서              ",
+      "rcept_dt": "20261201",
+      "flr_nm": "기아",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800688"
+    },
+    {
+      "rcept_no": "20261201800674",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "report_nm": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
+      "rcept_dt": "20261201",
+      "flr_nm": "SK하이닉스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800674"
     },
     {
       "rcept_no": "20261201800643",
@@ -277,6 +313,90 @@
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201700515"
+    },
+    {
+      "rcept_no": "20261201000380",
+      "corp_name": "SK",
+      "stock_code": "034730",
+      "report_nm": "증권신고서(채무증권)",
+      "rcept_dt": "20261201",
+      "flr_nm": "SK",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000380"
+    },
+    {
+      "rcept_no": "20261201000374",
+      "corp_name": "삼성증권",
+      "stock_code": "016360",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "flr_nm": "조한용",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000374"
+    },
+    {
+      "rcept_no": "20261201000371",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261201",
+      "flr_nm": "최정현",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000371"
+    },
+    {
+      "rcept_no": "20261201000366",
+      "corp_name": "뉴로메카",
+      "stock_code": "348340",
+      "report_nm": "주식등의대량보유상황보고서(약식)",
+      "rcept_dt": "20261201",
+      "flr_nm": "미래에셋자산운용",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "로봇·자동화",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000366"
+    },
+    {
+      "rcept_no": "20261201000365",
+      "corp_name": "원익IPS",
+      "stock_code": "240810",
+      "report_nm": "주식등의대량보유상황보고서(약식)",
+      "rcept_dt": "20261201",
+      "flr_nm": "미래에셋자산운용",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000365"
+    },
+    {
+      "rcept_no": "20261201000364",
+      "corp_name": "하이젠알앤엠",
+      "stock_code": "160190",
+      "report_nm": "주식등의대량보유상황보고서(약식)",
+      "rcept_dt": "20261201",
+      "flr_nm": "미래에셋자산운용",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "로봇·자동화",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000364"
+    },
+    {
+      "rcept_no": "20261201000351",
+      "corp_name": "고영",
+      "stock_code": "098460",
+      "report_nm": "주식등의대량보유상황보고서(약식)",
+      "rcept_dt": "20261201",
+      "flr_nm": "J.P.MORGANSECURITIESPLC",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000351"
     },
     {
       "rcept_no": "20261201000322",
@@ -5881,126 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000836"
-    },
-    {
-      "rcept_no": "20261126000825",
-      "corp_name": "에코프로비엠",
-      "stock_code": "247540",
-      "report_nm": "[기재정정]주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261126",
-      "flr_nm": "에코프로",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000825"
-    },
-    {
-      "rcept_no": "20261126000823",
-      "corp_name": "효성",
-      "stock_code": "004800",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "rcept_dt": "20261126",
-      "flr_nm": "효성",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "원전·전력인프라",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000823"
-    },
-    {
-      "rcept_no": "20261126000802",
-      "corp_name": "지투지바이오",
-      "stock_code": "456160",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261126",
-      "flr_nm": "이주한",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000802"
-    },
-    {
-      "rcept_no": "20261126000793",
-      "corp_name": "에코프로비엠",
-      "stock_code": "247540",
-      "report_nm": "[기재정정]주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261126",
-      "flr_nm": "에코프로",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000793"
-    },
-    {
-      "rcept_no": "20261126000787",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "[기재정정]일괄신고추가서류(파생결합증권-주가연계증권)",
-      "rcept_dt": "20261126",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000787"
-    },
-    {
-      "rcept_no": "20261126000771",
-      "corp_name": "에코프로비엠",
-      "stock_code": "247540",
-      "report_nm": "[기재정정]주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261126",
-      "flr_nm": "에코프로",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000771"
-    },
-    {
-      "rcept_no": "20261126000770",
-      "corp_name": "솔브레인",
-      "stock_code": "357780",
-      "report_nm": "주요사항보고서(자기주식처분결정)",
-      "rcept_dt": "20261126",
-      "flr_nm": "솔브레인",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000770"
-    },
-    {
-      "rcept_no": "20261126000754",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261126",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000754"
-    },
-    {
-      "rcept_no": "20261126000749",
-      "corp_name": "엘앤에프",
-      "stock_code": "066970",
-      "report_nm": "주요사항보고서(자본으로인정되는채무증권발행결정)",
-      "rcept_dt": "20261126",
-      "flr_nm": "엘앤에프",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000749"
-    },
-    {
-      "rcept_no": "20261126000735",
-      "corp_name": "심텍",
-      "stock_code": "222800",
-      "report_nm": "주요사항보고서(자본으로인정되는채무증권발행결정)",
-      "rcept_dt": "20261126",
-      "flr_nm": "심텍",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000735"
     }
   ]
 }
