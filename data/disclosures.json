@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-01 09:31:20",
+  "updated_at": "2026-12-01 10:01:24",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261201800250",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "report_nm": "조회공시요구(풍문또는보도)              ",
+      "rcept_dt": "20261201",
+      "flr_nm": "유가증권시장본부",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250"
+    },
     {
       "rcept_no": "20261201800196",
       "corp_name": "삼성중공업",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800279"
-    },
-    {
-      "rcept_no": "20261125800220",
-      "corp_name": "현대로템",
-      "stock_code": "064350",
-      "report_nm": "임시주주총회결과              ",
-      "rcept_dt": "20261125",
-      "flr_nm": "현대로템",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "방위산업·우주항공",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800220"
     }
   ]
 }
