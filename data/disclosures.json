@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-02 20:31:04",
+  "updated_at": "2026-12-03 02:58:13",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261202000450",
+      "corp_name": "엘앤에프",
+      "stock_code": "066970",
+      "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "rcept_dt": "20261203",
+      "flr_nm": "엘앤에프",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450"
+    },
     {
       "rcept_no": "20261202900437",
       "corp_name": "스튜디오드래곤",
@@ -25,6 +37,18 @@
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900222"
+    },
+    {
+      "rcept_no": "20261202800713",
+      "corp_name": "엘앤에프",
+      "stock_code": "066970",
+      "report_nm": "[기재정정]자기교환사채만기전취득결정              ",
+      "rcept_dt": "20261202",
+      "flr_nm": "엘앤에프",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800713"
     },
     {
       "rcept_no": "20261202800685",
@@ -1197,7 +1221,7 @@
       "report_nm": "주요사항보고서(전환사채권발행결정)",
       "rcept_dt": "20261202",
       "flr_nm": "엘앤에프",
-      "rm": "",
+      "rm": "정",
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440"
@@ -1293,7 +1317,7 @@
       "report_nm": "자기교환사채만기전취득결정              ",
       "rcept_dt": "20261201",
       "flr_nm": "엘앤에프",
-      "rm": "유",
+      "rm": "유정",
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800887"
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "인터넷·게임·플랫폼",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001578"
-    },
-    {
-      "rcept_no": "20261127001571",
-      "corp_name": "삼성증권",
-      "stock_code": "016360",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261127",
-      "flr_nm": "삼성증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001571"
-    },
-    {
-      "rcept_no": "20261127001561",
-      "corp_name": "삼성바이오로직스",
-      "stock_code": "207940",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "김슬기",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001561"
     }
   ]
 }
