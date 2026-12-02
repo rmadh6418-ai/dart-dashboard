@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-02 10:31:07",
+  "updated_at": "2026-12-02 11:01:23",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261202000059",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261202",
+      "flr_nm": "김태섭",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000059"
+    },
+    {
+      "rcept_no": "20261202000054",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261202",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000054"
+    },
+    {
+      "rcept_no": "20261202000050",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261202",
+      "flr_nm": "황이태",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000050"
+    },
     {
       "rcept_no": "20261202000003",
       "corp_name": "삼성전자",
@@ -5965,42 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900003"
-    },
-    {
-      "rcept_no": "20261126800627",
-      "corp_name": "현대모비스",
-      "stock_code": "012330",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261126",
-      "flr_nm": "현대모비스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800627"
-    },
-    {
-      "rcept_no": "20261126800604",
-      "corp_name": "현대모비스",
-      "stock_code": "012330",
-      "report_nm": "주주총회소집결의              ",
-      "rcept_dt": "20261126",
-      "flr_nm": "현대모비스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800604"
-    },
-    {
-      "rcept_no": "20261126800558",
-      "corp_name": "현대모비스",
-      "stock_code": "012330",
-      "report_nm": "대표이사(대표집행임원)변경(안내공시)              ",
-      "rcept_dt": "20261126",
-      "flr_nm": "현대모비스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800558"
     }
   ]
 }
