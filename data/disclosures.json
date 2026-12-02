@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-02 13:31:16",
+  "updated_at": "2026-12-02 14:01:05",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261202800215",
+      "corp_name": "OCI홀딩스",
+      "stock_code": "010060",
+      "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261202",
+      "flr_nm": "OCI홀딩스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800215"
+    },
+    {
+      "rcept_no": "20261202800206",
+      "corp_name": "OCI홀딩스",
+      "stock_code": "010060",
+      "report_nm": "[기재정정]투자판단관련주요경영사항(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261202",
+      "flr_nm": "OCI홀딩스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800206"
+    },
     {
       "rcept_no": "20261202800178",
       "corp_name": "한전기술",
@@ -37,6 +61,66 @@
       "market": "KOSPI 200",
       "sector": "화장품·의류",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800150"
+    },
+    {
+      "rcept_no": "20261202000157",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261202",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000157"
+    },
+    {
+      "rcept_no": "20261202000156",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261202",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000156"
+    },
+    {
+      "rcept_no": "20261202000152",
+      "corp_name": "삼성증권",
+      "stock_code": "016360",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261202",
+      "flr_nm": "삼성증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000152"
+    },
+    {
+      "rcept_no": "20261202000150",
+      "corp_name": "현대모비스",
+      "stock_code": "012330",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261202",
+      "flr_nm": "기아",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000150"
+    },
+    {
+      "rcept_no": "20261202000141",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261202",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000141"
     },
     {
       "rcept_no": "20261202000137",
@@ -5917,90 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000402"
-    },
-    {
-      "rcept_no": "20261127000396",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "[기재정정]일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261127",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000396"
-    },
-    {
-      "rcept_no": "20261127000388",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "문창성",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000388"
-    },
-    {
-      "rcept_no": "20261127000387",
-      "corp_name": "HMM",
-      "stock_code": "011200",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "rcept_dt": "20261127",
-      "flr_nm": "HMM",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000387"
-    },
-    {
-      "rcept_no": "20261127000384",
-      "corp_name": "에코프로머티",
-      "stock_code": "450080",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261127",
-      "flr_nm": "에코프로",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000384"
-    },
-    {
-      "rcept_no": "20261127000380",
-      "corp_name": "넷마블",
-      "stock_code": "251270",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "rcept_dt": "20261127",
-      "flr_nm": "넷마블",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000380"
-    },
-    {
-      "rcept_no": "20261127000377",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_nm": "특수관계인에대한증여",
-      "rcept_dt": "20261127",
-      "flr_nm": "SK하이닉스",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000377"
-    },
-    {
-      "rcept_no": "20261127000310",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "rcept_dt": "20261127",
-      "flr_nm": "키움증권",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000310"
     }
   ]
 }
