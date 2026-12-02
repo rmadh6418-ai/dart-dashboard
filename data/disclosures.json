@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-01 20:30:49",
+  "updated_at": "2026-12-02 09:01:08",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261202000003",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261202",
+      "flr_nm": "이인영",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000003"
+    },
+    {
+      "rcept_no": "20261202000001",
+      "corp_name": "삼성물산",
+      "stock_code": "028260",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261202",
+      "flr_nm": "김승현",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000001"
+    },
+    {
+      "rcept_no": "20261201000441",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261202",
+      "flr_nm": "부좌영",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000441"
+    },
+    {
+      "rcept_no": "20261201000440",
+      "corp_name": "엘앤에프",
+      "stock_code": "066970",
+      "report_nm": "주요사항보고서(전환사채권발행결정)",
+      "rcept_dt": "20261202",
+      "flr_nm": "엘앤에프",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440"
+    },
     {
       "rcept_no": "20261201900898",
       "corp_name": "오스코텍",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "자동차·운송장비",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800558"
-    },
-    {
-      "rcept_no": "20261126800542",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "최대주주등소유주식변동신고서              ",
-      "rcept_dt": "20261126",
-      "flr_nm": "대신증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800542"
-    },
-    {
-      "rcept_no": "20261126800435",
-      "corp_name": "GS",
-      "stock_code": "078930",
-      "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)              ",
-      "rcept_dt": "20261126",
-      "flr_nm": "GS",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800435"
-    },
-    {
-      "rcept_no": "20261126800411",
-      "corp_name": "HD현대",
-      "stock_code": "267250",
-      "report_nm": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-      "rcept_dt": "20261126",
-      "flr_nm": "HD현대",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411"
-    },
-    {
-      "rcept_no": "20261126800297",
-      "corp_name": "GS건설",
-      "stock_code": "006360",
-      "report_nm": "[기재정정]타인에대한채무보증결정              ",
-      "rcept_dt": "20261126",
-      "flr_nm": "GS건설",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "건설·시공",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800297"
     }
   ]
 }
