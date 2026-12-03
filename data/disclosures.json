@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-03 02:58:13",
+  "updated_at": "2026-12-03 09:01:01",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261203000004",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261203",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000004"
+    },
+    {
+      "rcept_no": "20261203000003",
+      "corp_name": "삼성에스디에스",
+      "stock_code": "018260",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261203",
+      "flr_nm": "배순민",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000003"
+    },
     {
       "rcept_no": "20261202000450",
       "corp_name": "엘앤에프",
@@ -13,6 +37,18 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450"
+    },
+    {
+      "rcept_no": "20261202000449",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261203",
+      "flr_nm": "허련",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449"
     },
     {
       "rcept_no": "20261202900437",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "인터넷·게임·플랫폼",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001600"
-    },
-    {
-      "rcept_no": "20261127001583",
-      "corp_name": "디어유",
-      "stock_code": "376300",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261127",
-      "flr_nm": "디어유",
-      "rm": "공",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001583"
-    },
-    {
-      "rcept_no": "20261127001580",
-      "corp_name": "GS",
-      "stock_code": "078930",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "rcept_dt": "20261127",
-      "flr_nm": "GS",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001580"
-    },
-    {
-      "rcept_no": "20261127001578",
-      "corp_name": "NAVER",
-      "stock_code": "035420",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "이종주",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001578"
     }
   ]
 }
