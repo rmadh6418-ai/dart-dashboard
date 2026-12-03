@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-03 09:30:49",
+  "updated_at": "2026-12-03 10:01:12",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261203800147",
+      "corp_name": "한화시스템",
+      "stock_code": "272210",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261203",
+      "flr_nm": "한화시스템",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800147"
+    },
     {
       "rcept_no": "20261203800125",
       "corp_name": "한화시스템",
@@ -9,7 +21,7 @@
       "report_nm": "단일판매ㆍ공급계약체결              ",
       "rcept_dt": "20261203",
       "flr_nm": "한화시스템",
-      "rm": "유",
+      "rm": "유정",
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800125"
@@ -25,6 +37,18 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800123"
+    },
+    {
+      "rcept_no": "20261203000030",
+      "corp_name": "농심",
+      "stock_code": "004370",
+      "report_nm": "[기재정정]주요사항보고서(자기주식처분결정)",
+      "rcept_dt": "20261203",
+      "flr_nm": "농심",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "음식료·유통",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000030"
     },
     {
       "rcept_no": "20261203000004",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001632"
-    },
-    {
-      "rcept_no": "20261127001629",
-      "corp_name": "브이티",
-      "stock_code": "018290",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261127",
-      "flr_nm": "정철",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "미용의료·화장품",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001629"
-    },
-    {
-      "rcept_no": "20261127001626",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261127",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001626"
     }
   ]
 }
