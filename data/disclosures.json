@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 17:31:10",
+  "updated_at": "2026-12-03 18:01:19",
   "total_count": 500,
   "disclosures": [
     {
@@ -49,6 +49,30 @@
       "market": "KOSDAQ 150",
       "sector": "미용의료·화장품",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900251"
+    },
+    {
+      "rcept_no": "20261203800803",
+      "corp_name": "대우건설",
+      "stock_code": "047040",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261203",
+      "flr_nm": "대우건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800803"
+    },
+    {
+      "rcept_no": "20261203800778",
+      "corp_name": "엘앤에프",
+      "stock_code": "066970",
+      "report_nm": "불성실공시법인지정예고              ",
+      "rcept_dt": "20261203",
+      "flr_nm": "유가증권시장본부",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800778"
     },
     {
       "rcept_no": "20261203800504",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "건설·시공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800183"
-    },
-    {
-      "rcept_no": "20261127800182",
-      "corp_name": "한국가스공사",
-      "stock_code": "036460",
-      "report_nm": "단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "한국가스공사",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800182"
-    },
-    {
-      "rcept_no": "20261127800174",
-      "corp_name": "한국가스공사",
-      "stock_code": "036460",
-      "report_nm": "단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "한국가스공사",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800174"
     }
   ]
 }
