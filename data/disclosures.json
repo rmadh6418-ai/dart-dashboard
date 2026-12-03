@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-03 09:01:01",
+  "updated_at": "2026-12-03 09:30:49",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261203800125",
+      "corp_name": "한화시스템",
+      "stock_code": "272210",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261203",
+      "flr_nm": "한화시스템",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800125"
+    },
+    {
+      "rcept_no": "20261203800123",
+      "corp_name": "한미반도체",
+      "stock_code": "042700",
+      "report_nm": "기업설명회(IR)개최(안내공시)              ",
+      "rcept_dt": "20261203",
+      "flr_nm": "한미반도체",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800123"
+    },
     {
       "rcept_no": "20261203000004",
       "corp_name": "NH투자증권",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001626"
-    },
-    {
-      "rcept_no": "20261127001618",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001618"
-    },
-    {
-      "rcept_no": "20261127001600",
-      "corp_name": "NAVER",
-      "stock_code": "035420",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "오성권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001600"
     }
   ]
 }
