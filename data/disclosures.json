@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 10:01:12",
+  "updated_at": "2026-12-03 10:31:09",
   "total_count": 500,
   "disclosures": [
     {
@@ -37,6 +37,18 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800123"
+    },
+    {
+      "rcept_no": "20261203000058",
+      "corp_name": "한화",
+      "stock_code": "000880",
+      "report_nm": "자기주식취득결과보고서",
+      "rcept_dt": "20261203",
+      "flr_nm": "한화",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000058"
     },
     {
       "rcept_no": "20261203000030",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001637"
-    },
-    {
-      "rcept_no": "20261127001632",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "일괄신고추가서류(기타파생결합사채)",
-      "rcept_dt": "20261127",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001632"
     }
   ]
 }
