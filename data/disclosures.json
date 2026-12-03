@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 13:31:03",
+  "updated_at": "2026-12-03 14:01:16",
   "total_count": 500,
   "disclosures": [
     {
@@ -61,6 +61,54 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800123"
+    },
+    {
+      "rcept_no": "20261203000157",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261203",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000157"
+    },
+    {
+      "rcept_no": "20261203000150",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261203",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000150"
+    },
+    {
+      "rcept_no": "20261203000147",
+      "corp_name": "한화투자증권",
+      "stock_code": "003530",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261203",
+      "flr_nm": "한화투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000147"
+    },
+    {
+      "rcept_no": "20261203000141",
+      "corp_name": "한화투자증권",
+      "stock_code": "003530",
+      "report_nm": "일괄신고추가서류(기타파생결합사채)",
+      "rcept_dt": "20261203",
+      "flr_nm": "한화투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000141"
     },
     {
       "rcept_no": "20261203000129",
@@ -5953,54 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001821"
-    },
-    {
-      "rcept_no": "20261127001820",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "[기재정정]특수관계인과의보험거래",
-      "rcept_dt": "20261127",
-      "flr_nm": "삼성전자",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001820"
-    },
-    {
-      "rcept_no": "20261127001815",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001815"
-    },
-    {
-      "rcept_no": "20261127001789",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "박승현",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001789"
-    },
-    {
-      "rcept_no": "20261127001784",
-      "corp_name": "로보스타",
-      "stock_code": "090360",
-      "report_nm": "주식등의대량보유상황보고서(약식)",
-      "rcept_dt": "20261127",
-      "flr_nm": "미래에셋자산운용",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001784"
     }
   ]
 }
