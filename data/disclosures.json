@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 15:01:07",
+  "updated_at": "2026-12-03 15:31:06",
   "total_count": 500,
   "disclosures": [
     {
@@ -73,6 +73,54 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800123"
+    },
+    {
+      "rcept_no": "20261203000289",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261203",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000289"
+    },
+    {
+      "rcept_no": "20261203000285",
+      "corp_name": "대신증권",
+      "stock_code": "003540",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261203",
+      "flr_nm": "대신증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000285"
+    },
+    {
+      "rcept_no": "20261203000272",
+      "corp_name": "대신증권",
+      "stock_code": "003540",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261203",
+      "flr_nm": "대신증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000272"
+    },
+    {
+      "rcept_no": "20261203000264",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261203",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000264"
     },
     {
       "rcept_no": "20261203000252",
@@ -5953,54 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001865"
-    },
-    {
-      "rcept_no": "20261127001861",
-      "corp_name": "지노믹트리",
-      "stock_code": "228760",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "이홍선",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001861"
-    },
-    {
-      "rcept_no": "20261127001860",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "조태훈",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001860"
-    },
-    {
-      "rcept_no": "20261127001858",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "특수관계인과의보험거래",
-      "rcept_dt": "20261127",
-      "flr_nm": "삼성전자",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001858"
-    },
-    {
-      "rcept_no": "20261127001851",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "특수관계인과의보험거래",
-      "rcept_dt": "20261127",
-      "flr_nm": "삼성전자",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001851"
     }
   ]
 }
