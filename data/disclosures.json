@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:01:10",
+  "updated_at": "2026-12-03 11:31:04",
   "total_count": 500,
   "disclosures": [
     {
@@ -37,6 +37,54 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800123"
+    },
+    {
+      "rcept_no": "20261203000091",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261203",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000091"
+    },
+    {
+      "rcept_no": "20261203000081",
+      "corp_name": "SK",
+      "stock_code": "034730",
+      "report_nm": "[첨부정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "rcept_dt": "20261203",
+      "flr_nm": "SK",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000081"
+    },
+    {
+      "rcept_no": "20261203000080",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261203",
+      "flr_nm": "박충신",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080"
+    },
+    {
+      "rcept_no": "20261203000075",
+      "corp_name": "농심",
+      "stock_code": "004370",
+      "report_nm": "[기재정정]자기주식처분결과보고서",
+      "rcept_dt": "20261203",
+      "flr_nm": "농심",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "음식료·유통",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000075"
     },
     {
       "rcept_no": "20261203000058",
@@ -3369,7 +3417,7 @@
       "report_nm": "주요사항보고서(주식교환ㆍ이전결정)",
       "rcept_dt": "20261130",
       "flr_nm": "SK",
-      "rm": "",
+      "rm": "정",
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001597"
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001700"
-    },
-    {
-      "rcept_no": "20261127001671",
-      "corp_name": "SK증권",
-      "stock_code": "001510",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "SK증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001671"
-    },
-    {
-      "rcept_no": "20261127001653",
-      "corp_name": "하나금융지주",
-      "stock_code": "086790",
-      "report_nm": "일괄신고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "하나금융지주",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001653"
-    },
-    {
-      "rcept_no": "20261127001644",
-      "corp_name": "HD현대일렉트릭",
-      "stock_code": "267260",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261127",
-      "flr_nm": "HD현대일렉트릭",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "원전·전력인프라",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001644"
-    },
-    {
-      "rcept_no": "20261127001637",
-      "corp_name": "SK증권",
-      "stock_code": "001510",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261127",
-      "flr_nm": "SK증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001637"
     }
   ]
 }
