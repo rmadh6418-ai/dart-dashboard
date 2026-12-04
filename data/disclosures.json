@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 17:31:12",
+  "updated_at": "2026-12-04 18:01:23",
   "total_count": 500,
   "disclosures": [
     {
@@ -73,6 +73,18 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900141"
+    },
+    {
+      "rcept_no": "20261204800860",
+      "corp_name": "F&F",
+      "stock_code": "383220",
+      "report_nm": "풍문또는보도에대한해명(미확정)              ",
+      "rcept_dt": "20261204",
+      "flr_nm": "F&F",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화장품·의류",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800860"
     },
     {
       "rcept_no": "20261204800728",
@@ -205,6 +217,30 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800005"
+    },
+    {
+      "rcept_no": "20261204000656",
+      "corp_name": "로보티즈",
+      "stock_code": "108490",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261204",
+      "flr_nm": "김세형",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "로봇·자동화",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000656"
+    },
+    {
+      "rcept_no": "20261204000652",
+      "corp_name": "KB금융",
+      "stock_code": "105560",
+      "report_nm": "주요사항보고서(상각형조건부자본증권발행결정)",
+      "rcept_dt": "20261204",
+      "flr_nm": "KB금융",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000652"
     },
     {
       "rcept_no": "20261204000637",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000956"
-    },
-    {
-      "rcept_no": "20261130000933",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000933"
-    },
-    {
-      "rcept_no": "20261130000893",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "장종각",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000893"
-    },
-    {
-      "rcept_no": "20261130000889",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261130",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000889"
     }
   ]
 }
