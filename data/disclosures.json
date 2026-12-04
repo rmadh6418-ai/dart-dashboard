@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-04 10:01:47",
+  "updated_at": "2026-12-04 10:31:05",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261204900141",
+      "corp_name": "테크윙",
+      "stock_code": "089030",
+      "report_nm": "단일판매ㆍ공급계약체결(자율공시)              ",
+      "rcept_dt": "20261204",
+      "flr_nm": "테크윙",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900141"
+    },
     {
       "rcept_no": "20261204800096",
       "corp_name": "한화시스템",
@@ -37,6 +49,42 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800005"
+    },
+    {
+      "rcept_no": "20261204000115",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261204",
+      "flr_nm": "김재영",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000115"
+    },
+    {
+      "rcept_no": "20261204000098",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261204",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000098"
+    },
+    {
+      "rcept_no": "20261204000092",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261204",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000092"
     },
     {
       "rcept_no": "20261204000088",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "건설·시공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800965"
-    },
-    {
-      "rcept_no": "20261127800945",
-      "corp_name": "엘앤에프",
-      "stock_code": "066970",
-      "report_nm": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "엘앤에프",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800945"
-    },
-    {
-      "rcept_no": "20261127800938",
-      "corp_name": "엘앤에프",
-      "stock_code": "066970",
-      "report_nm": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "엘앤에프",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800938"
-    },
-    {
-      "rcept_no": "20261127800797",
-      "corp_name": "현대건설",
-      "stock_code": "000720",
-      "report_nm": "기타경영사항(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "현대건설",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "건설·시공",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800797"
-    },
-    {
-      "rcept_no": "20261127800709",
-      "corp_name": "고려아연",
-      "stock_code": "010130",
-      "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "고려아연",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "철강·금속",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800709"
     }
   ]
 }
