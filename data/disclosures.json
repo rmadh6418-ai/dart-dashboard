@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-04 12:03:26",
+  "updated_at": "2026-12-04 12:31:13",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261204900235",
+      "corp_name": "새빗켐",
+      "stock_code": "107600",
+      "report_nm": "임시주주총회결과              ",
+      "rcept_dt": "20261204",
+      "flr_nm": "새빗켐",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900235"
+    },
     {
       "rcept_no": "20261204900141",
       "corp_name": "테크윙",
@@ -61,6 +73,18 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800005"
+    },
+    {
+      "rcept_no": "20261204000176",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261204",
+      "flr_nm": "김태영",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176"
     },
     {
       "rcept_no": "20261204000171",
@@ -5977,30 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900498"
-    },
-    {
-      "rcept_no": "20261127900138",
-      "corp_name": "삼화네트웍스",
-      "stock_code": "046390",
-      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "삼화네트웍스",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900138"
-    },
-    {
-      "rcept_no": "20261127801132",
-      "corp_name": "삼성증권",
-      "stock_code": "016360",
-      "report_nm": "단기차입금증가결정              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "삼성증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801132"
     }
   ]
 }
