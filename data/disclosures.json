@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:30:52",
+  "updated_at": "2026-12-04 14:01:16",
   "total_count": 500,
   "disclosures": [
     {
@@ -25,6 +25,18 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900141"
+    },
+    {
+      "rcept_no": "20261204800252",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261204",
+      "flr_nm": "현대건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800252"
     },
     {
       "rcept_no": "20261204800193",
@@ -73,6 +85,78 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800005"
+    },
+    {
+      "rcept_no": "20261204000220",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261204",
+      "flr_nm": "변상미",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000220"
+    },
+    {
+      "rcept_no": "20261204000218",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261204",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000218"
+    },
+    {
+      "rcept_no": "20261204000213",
+      "corp_name": "삼성증권",
+      "stock_code": "016360",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261204",
+      "flr_nm": "삼성증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000213"
+    },
+    {
+      "rcept_no": "20261204000211",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261204",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000211"
+    },
+    {
+      "rcept_no": "20261204000202",
+      "corp_name": "DB하이텍",
+      "stock_code": "000990",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261204",
+      "flr_nm": "정주환",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000202"
+    },
+    {
+      "rcept_no": "20261204000200",
+      "corp_name": "삼성증권",
+      "stock_code": "016360",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261204",
+      "flr_nm": "삼성증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000200"
     },
     {
       "rcept_no": "20261204000176",
@@ -5917,90 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002033"
-    },
-    {
-      "rcept_no": "20261127901128",
-      "corp_name": "휴림로봇",
-      "stock_code": "090710",
-      "report_nm": "투자판단관련주요경영사항              (회계처리기준 위반행위로 인한 검찰 항소 판결 관련 진행사항)",
-      "rcept_dt": "20261127",
-      "flr_nm": "휴림로봇",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901128"
-    },
-    {
-      "rcept_no": "20261127901080",
-      "corp_name": "HPSP",
-      "stock_code": "403870",
-      "report_nm": "최대주주변경을수반하는주식담보제공계약체결              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "HPSP",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901080"
-    },
-    {
-      "rcept_no": "20261127901072",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "엔켐",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901072"
-    },
-    {
-      "rcept_no": "20261127901042",
-      "corp_name": "동국제약",
-      "stock_code": "086450",
-      "report_nm": "상호변경안내              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "동국제약",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901042"
-    },
-    {
-      "rcept_no": "20261127901003",
-      "corp_name": "동국제약",
-      "stock_code": "086450",
-      "report_nm": "임시주주총회결과              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "동국제약",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901003"
-    },
-    {
-      "rcept_no": "20261127900731",
-      "corp_name": "이녹스첨단소재",
-      "stock_code": "272290",
-      "report_nm": "[기재정정]타인에대한채무보증결정              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "이녹스첨단소재",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900731"
-    },
-    {
-      "rcept_no": "20261127900498",
-      "corp_name": "더블유씨피",
-      "stock_code": "393890",
-      "report_nm": "전환가액의조정              ",
-      "rcept_dt": "20261127",
-      "flr_nm": "더블유씨피",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900498"
     }
   ]
 }
