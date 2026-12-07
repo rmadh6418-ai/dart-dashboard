@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 17:30:49",
+  "updated_at": "2026-12-07 18:01:02",
   "total_count": 500,
   "disclosures": [
     {
@@ -409,6 +409,42 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244"
+    },
+    {
+      "rcept_no": "20261207000451",
+      "corp_name": "고려아연",
+      "stock_code": "010130",
+      "report_nm": "주요사항보고서(소송등의제기)",
+      "rcept_dt": "20261207",
+      "flr_nm": "고려아연",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "철강·금속",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000451"
+    },
+    {
+      "rcept_no": "20261207000446",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261207",
+      "flr_nm": "한정훈",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446"
+    },
+    {
+      "rcept_no": "20261207000445",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261207",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000445"
     },
     {
       "rcept_no": "20261207000438",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001746"
-    },
-    {
-      "rcept_no": "20261130001738",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001738"
-    },
-    {
-      "rcept_no": "20261130001733",
-      "corp_name": "현대모비스",
-      "stock_code": "012330",
-      "report_nm": "자기주식처분결과보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "현대모비스",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001733"
-    },
-    {
-      "rcept_no": "20261130001730",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "이현수",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730"
     }
   ]
 }
