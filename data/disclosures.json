@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-07 10:31:10",
+  "updated_at": "2026-12-07 11:01:08",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261207900276",
+      "corp_name": "성광벤드",
+      "stock_code": "014620",
+      "report_nm": "기업설명회(IR)개최              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "성광벤드",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "피팅·배관기자재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900276"
+    },
+    {
+      "rcept_no": "20261207800266",
+      "corp_name": "기업은행",
+      "stock_code": "024110",
+      "report_nm": "풍문또는보도에대한해명(미확정)              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "기업은행",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800266"
+    },
     {
       "rcept_no": "20261207800248",
       "corp_name": "삼성전자",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001109"
-    },
-    {
-      "rcept_no": "20261130001099",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "오정강",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001099"
-    },
-    {
-      "rcept_no": "20261130001081",
-      "corp_name": "고려아연",
-      "stock_code": "010130",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "고려아연",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "철강·금속",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001081"
     }
   ]
 }
