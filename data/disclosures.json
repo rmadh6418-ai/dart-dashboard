@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-06 23:28:15",
+  "updated_at": "2026-12-07 09:00:53",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261207000002",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261207",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000002"
+    },
+    {
+      "rcept_no": "20261201100002",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "효력발생안내( 2026.11.27. 제출 일괄신고서 )",
+      "rcept_dt": "20261207",
+      "flr_nm": "금융감독원",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201100002"
+    },
+    {
+      "rcept_no": "20261127100002",
+      "corp_name": "하나금융지주",
+      "stock_code": "086790",
+      "report_nm": "효력발생안내( 2026.11.27. 제출 일괄신고서 )",
+      "rcept_dt": "20261207",
+      "flr_nm": "금융감독원",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127100002"
+    },
+    {
+      "rcept_no": "20261125100016",
+      "corp_name": "SK이노베이션",
+      "stock_code": "096770",
+      "report_nm": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )",
+      "rcept_dt": "20261207",
+      "flr_nm": "금융감독원",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125100016"
+    },
     {
       "rcept_no": "20261204900650",
       "corp_name": "심텍",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000988"
-    },
-    {
-      "rcept_no": "20261130000986",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
-      "rcept_dt": "20261130",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000986"
-    },
-    {
-      "rcept_no": "20261130000980",
-      "corp_name": "신세계",
-      "stock_code": "004170",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "신세계",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "음식료·유통",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000980"
-    },
-    {
-      "rcept_no": "20261130000960",
-      "corp_name": "한국타이어앤테크놀로지",
-      "stock_code": "161390",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "한국타이어앤테크놀로지",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000960"
-    },
-    {
-      "rcept_no": "20261130000956",
-      "corp_name": "한화오션",
-      "stock_code": "042660",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "한화오션",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000956"
     }
   ]
 }
