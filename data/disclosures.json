@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 13:30:51",
+  "updated_at": "2026-12-07 14:01:11",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,42 @@
       "market": "KOSDAQ 150",
       "sector": "피팅·배관기자재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900276"
+    },
+    {
+      "rcept_no": "20261207800384",
+      "corp_name": "삼성전기",
+      "stock_code": "009150",
+      "report_nm": "최대주주등소유주식변동신고서              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "삼성전기",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800384"
+    },
+    {
+      "rcept_no": "20261207800374",
+      "corp_name": "한전기술",
+      "stock_code": "052690",
+      "report_nm": "[기재정정]주주총회소집결의              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "한전기술",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "원전·전력인프라",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800374"
+    },
+    {
+      "rcept_no": "20261207800365",
+      "corp_name": "한전기술",
+      "stock_code": "052690",
+      "report_nm": "[기재정정]주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "한전기술",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "원전·전력인프라",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800365"
     },
     {
       "rcept_no": "20261207800318",
@@ -85,6 +121,18 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244"
+    },
+    {
+      "rcept_no": "20261207000145",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261207",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000145"
     },
     {
       "rcept_no": "20261207000121",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001232"
-    },
-    {
-      "rcept_no": "20261130001214",
-      "corp_name": "HK이노엔",
-      "stock_code": "195940",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "HK이노엔",
-      "rm": "공",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001214"
-    },
-    {
-      "rcept_no": "20261130001206",
-      "corp_name": "CJ ENM",
-      "stock_code": "035760",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "CJ ENM",
-      "rm": "공",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001206"
-    },
-    {
-      "rcept_no": "20261130001161",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001161"
-    },
-    {
-      "rcept_no": "20261130001156",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "미래에셋증권",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001156"
     }
   ]
 }
