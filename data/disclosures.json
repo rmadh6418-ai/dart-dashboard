@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-07 09:00:53",
+  "updated_at": "2026-12-07 09:30:49",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261207000005",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261207",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000005"
+    },
     {
       "rcept_no": "20261207000002",
       "corp_name": "미래에셋증권",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000994"
-    },
-    {
-      "rcept_no": "20261130000988",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "이동복",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000988"
     }
   ]
 }
