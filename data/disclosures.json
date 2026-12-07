@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-07 10:01:02",
+  "updated_at": "2026-12-07 10:31:10",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261207800248",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "조회공시요구(풍문또는보도)              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "유가증권시장본부",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248"
+    },
+    {
+      "rcept_no": "20261207800245",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "현대건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800245"
+    },
     {
       "rcept_no": "20261207800244",
       "corp_name": "LG에너지솔루션",
@@ -13,6 +37,42 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244"
+    },
+    {
+      "rcept_no": "20261207000038",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261207",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000038"
+    },
+    {
+      "rcept_no": "20261207000031",
+      "corp_name": "SK이노베이션",
+      "stock_code": "096770",
+      "report_nm": "투자설명서",
+      "rcept_dt": "20261207",
+      "flr_nm": "SK이노베이션",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000031"
+    },
+    {
+      "rcept_no": "20261207000030",
+      "corp_name": "LG디스플레이",
+      "stock_code": "034220",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261207",
+      "flr_nm": "이승익",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000030"
     },
     {
       "rcept_no": "20261207000005",
@@ -5941,66 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "철강·금속",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001081"
-    },
-    {
-      "rcept_no": "20261130001075",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "와이어트그룹",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001075"
-    },
-    {
-      "rcept_no": "20261130001066",
-      "corp_name": "한국콜마",
-      "stock_code": "161890",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "한국콜마",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "화장품·의류",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001066"
-    },
-    {
-      "rcept_no": "20261130001053",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261130",
-      "flr_nm": "와이어트그룹",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001053"
-    },
-    {
-      "rcept_no": "20261130001051",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "NH투자증권",
-      "rm": "정",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001051"
-    },
-    {
-      "rcept_no": "20261130001039",
-      "corp_name": "이마트",
-      "stock_code": "139480",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "이마트",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "음식료·유통",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001039"
     }
   ]
 }
