@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-07 09:30:49",
+  "updated_at": "2026-12-07 10:01:02",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261207800244",
+      "corp_name": "LG에너지솔루션",
+      "stock_code": "373220",
+      "report_nm": "생산중단              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "LG에너지솔루션",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244"
+    },
     {
       "rcept_no": "20261207000005",
       "corp_name": "현대차증권",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "음식료·유통",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001039"
-    },
-    {
-      "rcept_no": "20261130000994",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "일괄신고추가서류(기타파생결합증권)",
-      "rcept_dt": "20261130",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000994"
     }
   ]
 }
