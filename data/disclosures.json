@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 11:01:08",
+  "updated_at": "2026-12-07 11:31:04",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,30 @@
       "market": "KOSDAQ 150",
       "sector": "피팅·배관기자재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900276"
+    },
+    {
+      "rcept_no": "20261207800318",
+      "corp_name": "GS건설",
+      "stock_code": "006360",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "GS건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800318"
+    },
+    {
+      "rcept_no": "20261207800311",
+      "corp_name": "GS건설",
+      "stock_code": "006360",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261207",
+      "flr_nm": "GS건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800311"
     },
     {
       "rcept_no": "20261207800266",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001136"
-    },
-    {
-      "rcept_no": "20261130001117",
-      "corp_name": "삼성물산",
-      "stock_code": "028260",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_dt": "20261130",
-      "flr_nm": "삼성물산",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001117"
-    },
-    {
-      "rcept_no": "20261130001109",
-      "corp_name": "삼성물산",
-      "stock_code": "028260",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "이보연",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001109"
     }
   ]
 }
