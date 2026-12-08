@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 16:30:54",
+  "updated_at": "2026-12-08 16:59:02",
   "total_count": 500,
   "disclosures": [
     {
@@ -15,6 +15,18 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900552"
     },
     {
+      "rcept_no": "20261208900549",
+      "corp_name": "팸텍",
+      "stock_code": "271830",
+      "report_nm": "주주총회소집결의              ",
+      "rcept_dt": "20261208",
+      "flr_nm": "팸텍",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900549"
+    },
+    {
       "rcept_no": "20261208900544",
       "corp_name": "팸텍",
       "stock_code": "271830",
@@ -25,6 +37,30 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900544"
+    },
+    {
+      "rcept_no": "20261208800596",
+      "corp_name": "롯데케미칼",
+      "stock_code": "011170",
+      "report_nm": "[기재정정]타인에대한채무보증결정              ",
+      "rcept_dt": "20261208",
+      "flr_nm": "롯데케미칼",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800596"
+    },
+    {
+      "rcept_no": "20261208800566",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "report_nm": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
+      "rcept_dt": "20261208",
+      "flr_nm": "SK하이닉스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566"
     },
     {
       "rcept_no": "20261208800491",
@@ -109,6 +145,18 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800170"
+    },
+    {
+      "rcept_no": "20261208000316",
+      "corp_name": "한국금융지주",
+      "stock_code": "071050",
+      "report_nm": "[기재정정]증권신고서(채무증권)",
+      "rcept_dt": "20261208",
+      "flr_nm": "한국금융지주",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000316"
     },
     {
       "rcept_no": "20261208000287",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000069"
-    },
-    {
-      "rcept_no": "20261201000067",
-      "corp_name": "태광",
-      "stock_code": "023160",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "대신인터내셔날",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "피팅·배관기자재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000067"
-    },
-    {
-      "rcept_no": "20261201000066",
-      "corp_name": "태광",
-      "stock_code": "023160",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261201",
-      "flr_nm": "대신인터내셔날",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "피팅·배관기자재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000066"
-    },
-    {
-      "rcept_no": "20261201000061",
-      "corp_name": "현대건설",
-      "stock_code": "000720",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "김우진",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "건설·시공",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000061"
-    },
-    {
-      "rcept_no": "20261201000050",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "오하나",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000050"
     }
   ]
 }
