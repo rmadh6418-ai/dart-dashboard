@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 14:00:58",
+  "updated_at": "2026-12-08 14:30:56",
   "total_count": 500,
   "disclosures": [
     {
@@ -37,6 +37,30 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800170"
+    },
+    {
+      "rcept_no": "20261208000165",
+      "corp_name": "에코프로",
+      "stock_code": "086520",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261208",
+      "flr_nm": "이동채",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000165"
+    },
+    {
+      "rcept_no": "20261208000157",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261208",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000157"
     },
     {
       "rcept_no": "20261208000133",
@@ -5977,30 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900871"
-    },
-    {
-      "rcept_no": "20261130900751",
-      "corp_name": "동화기업",
-      "stock_code": "025900",
-      "report_nm": "금전대여결정              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "동화기업",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900751"
-    },
-    {
-      "rcept_no": "20261130801063",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "SK",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801063"
     }
   ]
 }
