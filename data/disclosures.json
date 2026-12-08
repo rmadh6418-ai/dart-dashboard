@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 14:30:56",
+  "updated_at": "2026-12-08 15:01:21",
   "total_count": 500,
   "disclosures": [
     {
@@ -39,6 +39,114 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800170"
     },
     {
+      "rcept_no": "20261208000199",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "rcept_dt": "20261208",
+      "flr_nm": "카카오",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000199"
+    },
+    {
+      "rcept_no": "20261208000197",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "rcept_dt": "20261208",
+      "flr_nm": "카카오",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000197"
+    },
+    {
+      "rcept_no": "20261208000195",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "rcept_dt": "20261208",
+      "flr_nm": "카카오",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000195"
+    },
+    {
+      "rcept_no": "20261208000194",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "rcept_dt": "20261208",
+      "flr_nm": "카카오",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000194"
+    },
+    {
+      "rcept_no": "20261208000192",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "rcept_dt": "20261208",
+      "flr_nm": "카카오",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000192"
+    },
+    {
+      "rcept_no": "20261208000189",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "rcept_dt": "20261208",
+      "flr_nm": "카카오",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000189"
+    },
+    {
+      "rcept_no": "20261208000181",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "rcept_dt": "20261208",
+      "flr_nm": "카카오",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000181"
+    },
+    {
+      "rcept_no": "20261208000178",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "rcept_dt": "20261208",
+      "flr_nm": "카카오",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000178"
+    },
+    {
+      "rcept_no": "20261208000168",
+      "corp_name": "삼성증권",
+      "stock_code": "016360",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261208",
+      "flr_nm": "삼성증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000168"
+    },
+    {
       "rcept_no": "20261208000165",
       "corp_name": "에코프로",
       "stock_code": "086520",
@@ -61,6 +169,18 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000157"
+    },
+    {
+      "rcept_no": "20261208000151",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "[기재정정]주요사항보고서(회사분할결정)",
+      "rcept_dt": "20261208",
+      "flr_nm": "카카오",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000151"
     },
     {
       "rcept_no": "20261208000133",
@@ -5881,126 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001798"
-    },
-    {
-      "rcept_no": "20261130001793",
-      "corp_name": "삼성물산",
-      "stock_code": "028260",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "표유경",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001793"
-    },
-    {
-      "rcept_no": "20261130901213",
-      "corp_name": "리노공업",
-      "stock_code": "058470",
-      "report_nm": "[기재정정]신규시설투자등              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "리노공업",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901213"
-    },
-    {
-      "rcept_no": "20261130901095",
-      "corp_name": "서진시스템",
-      "stock_code": "178320",
-      "report_nm": "[기재정정]타인에대한채무보증결정              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "서진시스템",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901095"
-    },
-    {
-      "rcept_no": "20261130901087",
-      "corp_name": "서진시스템",
-      "stock_code": "178320",
-      "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "서진시스템",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901087"
-    },
-    {
-      "rcept_no": "20261130901075",
-      "corp_name": "카카오게임즈",
-      "stock_code": "293490",
-      "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "카카오게임즈",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "게임·소프트웨어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901075"
-    },
-    {
-      "rcept_no": "20261130901055",
-      "corp_name": "서진시스템",
-      "stock_code": "178320",
-      "report_nm": "타법인주식및출자증권취득결정              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "서진시스템",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901055"
-    },
-    {
-      "rcept_no": "20261130901037",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "엔켐",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901037"
-    },
-    {
-      "rcept_no": "20261130901019",
-      "corp_name": "서진시스템",
-      "stock_code": "178320",
-      "report_nm": "유상증자결정(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "서진시스템",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901019"
-    },
-    {
-      "rcept_no": "20261130900991",
-      "corp_name": "HLB",
-      "stock_code": "028300",
-      "report_nm": "전환가액의조정              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "HLB",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900991"
-    },
-    {
-      "rcept_no": "20261130900871",
-      "corp_name": "원익QnC",
-      "stock_code": "074600",
-      "report_nm": "신규시설투자등              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "원익QnC",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900871"
     }
   ]
 }
