@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-07 23:38:42",
+  "updated_at": "2026-12-08 09:30:47",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261208000009",
+      "corp_name": "고려아연",
+      "stock_code": "010130",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "rcept_dt": "20261208",
+      "flr_nm": "고려아연",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "철강·금속",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000009"
+    },
+    {
+      "rcept_no": "20261208000008",
+      "corp_name": "한국타이어앤테크놀로지",
+      "stock_code": "161390",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261208",
+      "flr_nm": "김응수",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000008"
+    },
     {
       "rcept_no": "20261207900870",
       "corp_name": "더블유씨피",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001767"
-    },
-    {
-      "rcept_no": "20261130001758",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001758"
-    },
-    {
-      "rcept_no": "20261130001746",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261130",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001746"
     }
   ]
 }
