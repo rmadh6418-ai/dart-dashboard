@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-08 11:31:02",
+  "updated_at": "2026-12-08 12:01:18",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261208800210",
+      "corp_name": "HD현대",
+      "stock_code": "267250",
+      "report_nm": "타인에대한채무보증결정(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261208",
+      "flr_nm": "HD현대",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800210"
+    },
     {
       "rcept_no": "20261208800200",
       "corp_name": "LG에너지솔루션",
@@ -25,6 +37,18 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800170"
+    },
+    {
+      "rcept_no": "20261208000090",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합증권-주식워런트증권)",
+      "rcept_dt": "20261208",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000090"
     },
     {
       "rcept_no": "20261208000057",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "건설·시공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800436"
-    },
-    {
-      "rcept_no": "20261130800418",
-      "corp_name": "한미반도체",
-      "stock_code": "042700",
-      "report_nm": "[기재정정]신규시설투자등(자율공시)              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "한미반도체",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800418"
-    },
-    {
-      "rcept_no": "20261130800410",
-      "corp_name": "삼성중공업",
-      "stock_code": "010140",
-      "report_nm": "주식소각결정              ",
-      "rcept_dt": "20261130",
-      "flr_nm": "삼성중공업",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800410"
     }
   ]
 }
