@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-08 15:31:09",
+  "updated_at": "2026-12-08 16:00:58",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261208800489",
+      "corp_name": "대신증권",
+      "stock_code": "003540",
+      "report_nm": "최대주주등소유주식변동신고서              ",
+      "rcept_dt": "20261208",
+      "flr_nm": "대신증권",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800489"
+    },
+    {
+      "rcept_no": "20261208800424",
+      "corp_name": "GS건설",
+      "stock_code": "006360",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261208",
+      "flr_nm": "GS건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800424"
+    },
     {
       "rcept_no": "20261208800210",
       "corp_name": "HD현대",
@@ -37,6 +61,18 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800170"
+    },
+    {
+      "rcept_no": "20261208000249",
+      "corp_name": "SK",
+      "stock_code": "034730",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261208",
+      "flr_nm": "최태원",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000249"
     },
     {
       "rcept_no": "20261208000227",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000014"
-    },
-    {
-      "rcept_no": "20261201000013",
-      "corp_name": "삼성에스디에스",
-      "stock_code": "018260",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "조경",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000013"
-    },
-    {
-      "rcept_no": "20261201000010",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "최선영",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000010"
-    },
-    {
-      "rcept_no": "20261201000007",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "SONG JOOYOUNG",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000007"
     }
   ]
 }
