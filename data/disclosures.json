@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-09 10:31:04",
+  "updated_at": "2026-12-09 11:01:19",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261209900135",
+      "corp_name": "하이젠알앤엠",
+      "stock_code": "160190",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261209",
+      "flr_nm": "하이젠알앤엠",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "로봇·자동화",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900135"
+    },
     {
       "rcept_no": "20261209800112",
       "corp_name": "HL만도",
@@ -73,6 +85,18 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+    },
+    {
+      "rcept_no": "20261209000066",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261209",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000066"
     },
     {
       "rcept_no": "20261209000021",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000209"
-    },
-    {
-      "rcept_no": "20261201000197",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
-      "rcept_dt": "20261201",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000197"
-    },
-    {
-      "rcept_no": "20261201000192",
-      "corp_name": "한국항공우주",
-      "stock_code": "047810",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "조진수",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "방위산업·우주항공",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000192"
     }
   ]
 }
