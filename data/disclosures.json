@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:01:19",
+  "updated_at": "2026-12-09 11:31:07",
   "total_count": 500,
   "disclosures": [
     {
@@ -85,6 +85,66 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+    },
+    {
+      "rcept_no": "20261209000091",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261209",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000091"
+    },
+    {
+      "rcept_no": "20261209000089",
+      "corp_name": "유진테크",
+      "stock_code": "084370",
+      "report_nm": "주식등의대량보유상황보고서(약식)",
+      "rcept_dt": "20261209",
+      "flr_nm": "CapitalResearchandManagementCompany",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000089"
+    },
+    {
+      "rcept_no": "20261209000085",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261209",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000085"
+    },
+    {
+      "rcept_no": "20261209000079",
+      "corp_name": "파크시스템스",
+      "stock_code": "140860",
+      "report_nm": "주식등의대량보유상황보고서(약식)",
+      "rcept_dt": "20261209",
+      "flr_nm": "CapitalResearchandManagementCompany",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000079"
+    },
+    {
+      "rcept_no": "20261209000072",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261209",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000072"
     },
     {
       "rcept_no": "20261209000066",
@@ -5941,66 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000222"
-    },
-    {
-      "rcept_no": "20261201000221",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261201",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000221"
-    },
-    {
-      "rcept_no": "20261201000220",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "일괄신고추가서류(기타파생결합사채)",
-      "rcept_dt": "20261201",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000220"
-    },
-    {
-      "rcept_no": "20261201000218",
-      "corp_name": "삼성전기",
-      "stock_code": "009150",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "박명준",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000218"
-    },
-    {
-      "rcept_no": "20261201000211",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261201",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000211"
-    },
-    {
-      "rcept_no": "20261201000209",
-      "corp_name": "삼성전기",
-      "stock_code": "009150",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "강대경",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000209"
     }
   ]
 }
