@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-09 10:01:18",
+  "updated_at": "2026-12-09 10:31:04",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261209800112",
+      "corp_name": "HL만도",
+      "stock_code": "204320",
+      "report_nm": "기타경영사항(자율공시)              (배당기준일 안내)",
+      "rcept_dt": "20261209",
+      "flr_nm": "HL만도",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800112"
+    },
+    {
+      "rcept_no": "20261209800108",
+      "corp_name": "HL만도",
+      "stock_code": "204320",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261209",
+      "flr_nm": "HL만도",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800108"
+    },
     {
       "rcept_no": "20261209800092",
       "corp_name": "한화오션",
@@ -49,6 +73,30 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+    },
+    {
+      "rcept_no": "20261209000021",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고서(기타파생결합증권)",
+      "rcept_dt": "20261209",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000021"
+    },
+    {
+      "rcept_no": "20261209000019",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고서(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261209",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000019"
     },
     {
       "rcept_no": "20261209000010",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000192"
-    },
-    {
-      "rcept_no": "20261201000190",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "한재필",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000190"
-    },
-    {
-      "rcept_no": "20261201000172",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261201",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000172"
-    },
-    {
-      "rcept_no": "20261201000168",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "이상원",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000168"
-    },
-    {
-      "rcept_no": "20261201000161",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261201",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000161"
     }
   ]
 }
