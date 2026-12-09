@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-09 11:31:07",
+  "updated_at": "2026-12-09 12:00:57",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261209900196",
+      "corp_name": "비엠티",
+      "stock_code": "086670",
+      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+      "rcept_dt": "20261209",
+      "flr_nm": "비엠티",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "피팅·배관기자재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900196"
+    },
+    {
+      "rcept_no": "20261209900195",
+      "corp_name": "비엠티",
+      "stock_code": "086670",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261209",
+      "flr_nm": "비엠티",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "피팅·배관기자재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900195"
+    },
     {
       "rcept_no": "20261209900135",
       "corp_name": "하이젠알앤엠",
@@ -5977,30 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "엔터·미디어",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000231"
-    },
-    {
-      "rcept_no": "20261201000223",
-      "corp_name": "POSCO홀딩스",
-      "stock_code": "005490",
-      "report_nm": "주요사항보고서(자기주식취득결정)",
-      "rcept_dt": "20261201",
-      "flr_nm": "POSCO홀딩스",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000223"
-    },
-    {
-      "rcept_no": "20261201000222",
-      "corp_name": "삼성전기",
-      "stock_code": "009150",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "신경아",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000222"
     }
   ]
 }
