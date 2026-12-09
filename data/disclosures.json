@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:31:11",
+  "updated_at": "2026-12-09 13:01:20",
   "total_count": 500,
   "disclosures": [
     {
@@ -121,6 +121,18 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+    },
+    {
+      "rcept_no": "20261209000125",
+      "corp_name": "현대해상",
+      "stock_code": "001450",
+      "report_nm": "주식등의대량보유상황보고서(약식)",
+      "rcept_dt": "20261209",
+      "flr_nm": "피델리티인스티튜셔널에셋매니지먼트트러스트컴퍼니",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "손해보험",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000125"
     },
     {
       "rcept_no": "20261209000091",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "화학·에너지",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000237"
-    },
-    {
-      "rcept_no": "20261201000234",
-      "corp_name": "디어유",
-      "stock_code": "376300",
-      "report_nm": "의결권대리행사권유참고서류",
-      "rcept_dt": "20261201",
-      "flr_nm": "디어유",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000234"
     }
   ]
 }
