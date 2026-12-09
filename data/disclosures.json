@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 13:31:13",
+  "updated_at": "2026-12-09 14:00:57",
   "total_count": 500,
   "disclosures": [
     {
@@ -121,6 +121,30 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+    },
+    {
+      "rcept_no": "20261209000163",
+      "corp_name": "삼성증권",
+      "stock_code": "016360",
+      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261209",
+      "flr_nm": "삼성증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000163"
+    },
+    {
+      "rcept_no": "20261209000159",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261209",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000159"
     },
     {
       "rcept_no": "20261209000142",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "손해보험",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000259"
-    },
-    {
-      "rcept_no": "20261201000255",
-      "corp_name": "LG에너지솔루션",
-      "stock_code": "373220",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261201",
-      "flr_nm": "LG화학",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000255"
-    },
-    {
-      "rcept_no": "20261201000247",
-      "corp_name": "한화오션",
-      "stock_code": "042660",
-      "report_nm": "자기주식취득결과보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "한화오션",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000247"
     }
   ]
 }
