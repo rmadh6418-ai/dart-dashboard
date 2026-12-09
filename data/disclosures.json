@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-09 05:07:01",
+  "updated_at": "2026-12-09 09:01:22",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261209800011",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "유상증자결정(종속회사의주요경영사항)              ",
+      "rcept_dt": "20261209",
+      "flr_nm": "삼성전자",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011"
+    },
+    {
+      "rcept_no": "20261209800009",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+      "rcept_dt": "20261209",
+      "flr_nm": "삼성전자",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009"
+    },
+    {
+      "rcept_no": "20261209800008",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "타법인주식및출자증권취득결정              ",
+      "rcept_dt": "20261209",
+      "flr_nm": "삼성전자",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+    },
     {
       "rcept_no": "20261208900723",
       "corp_name": "와이지엔터테인먼트",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000151"
-    },
-    {
-      "rcept_no": "20261201000148",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "한희구",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000148"
-    },
-    {
-      "rcept_no": "20261201000146",
-      "corp_name": "삼성생명",
-      "stock_code": "032830",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "송상진",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "손해보험",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000146"
-    },
-    {
-      "rcept_no": "20261201000143",
-      "corp_name": "삼성증권",
-      "stock_code": "016360",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "삼성증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000143"
     }
   ]
 }
