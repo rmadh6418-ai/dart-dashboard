@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:01:02",
+  "updated_at": "2026-12-09 15:30:52",
   "total_count": 500,
   "disclosures": [
     {
@@ -169,6 +169,66 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+    },
+    {
+      "rcept_no": "20261209000276",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261209",
+      "flr_nm": "강길환",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000276"
+    },
+    {
+      "rcept_no": "20261209000255",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261209",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000255"
+    },
+    {
+      "rcept_no": "20261209000251",
+      "corp_name": "한화투자증권",
+      "stock_code": "003530",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261209",
+      "flr_nm": "한화투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000251"
+    },
+    {
+      "rcept_no": "20261209000240",
+      "corp_name": "삼성증권",
+      "stock_code": "016360",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261209",
+      "flr_nm": "삼성증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000240"
+    },
+    {
+      "rcept_no": "20261209000238",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261209",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000238"
     },
     {
       "rcept_no": "20261209000232",
@@ -5941,66 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000365"
-    },
-    {
-      "rcept_no": "20261201000364",
-      "corp_name": "하이젠알앤엠",
-      "stock_code": "160190",
-      "report_nm": "주식등의대량보유상황보고서(약식)",
-      "rcept_dt": "20261201",
-      "flr_nm": "미래에셋자산운용",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000364"
-    },
-    {
-      "rcept_no": "20261201000351",
-      "corp_name": "고영",
-      "stock_code": "098460",
-      "report_nm": "주식등의대량보유상황보고서(약식)",
-      "rcept_dt": "20261201",
-      "flr_nm": "J.P.MORGANSECURITIESPLC",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000351"
-    },
-    {
-      "rcept_no": "20261201000322",
-      "corp_name": "솔브레인",
-      "stock_code": "357780",
-      "report_nm": "자기주식처분결과보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "솔브레인",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000322"
-    },
-    {
-      "rcept_no": "20261201000318",
-      "corp_name": "기아",
-      "stock_code": "000270",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261201",
-      "flr_nm": "현대자동차",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000318"
-    },
-    {
-      "rcept_no": "20261201000317",
-      "corp_name": "포스코퓨처엠",
-      "stock_code": "003670",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261201",
-      "flr_nm": "엄기천",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000317"
     }
   ]
 }
