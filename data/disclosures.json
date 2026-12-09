@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-09 12:00:57",
+  "updated_at": "2026-12-09 12:31:11",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261209900199",
+      "corp_name": "비엠티",
+      "stock_code": "086670",
+      "report_nm": "현금ㆍ현물배당결정              ",
+      "rcept_dt": "20261209",
+      "flr_nm": "비엠티",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "피팅·배관기자재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900199"
+    },
     {
       "rcept_no": "20261209900196",
       "corp_name": "비엠티",
@@ -5989,18 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "엔터·미디어",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000234"
-    },
-    {
-      "rcept_no": "20261201000231",
-      "corp_name": "디어유",
-      "stock_code": "376300",
-      "report_nm": "주주총회소집공고",
-      "rcept_dt": "20261201",
-      "flr_nm": "디어유",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000231"
     }
   ]
 }
