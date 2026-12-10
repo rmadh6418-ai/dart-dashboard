@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-10 18:30:58",
+  "updated_at": "2026-12-10 19:01:02",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261210901024",
+      "corp_name": "엔켐",
+      "stock_code": "348370",
+      "report_nm": "사채원리금미지급발생              ",
+      "rcept_dt": "20261210",
+      "flr_nm": "엔켐",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210901024"
+    },
     {
       "rcept_no": "20261210901000",
       "corp_name": "엔켐",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000347"
-    },
-    {
-      "rcept_no": "20261203000336",
-      "corp_name": "SK증권",
-      "stock_code": "001510",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261203",
-      "flr_nm": "SK증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000336"
     }
   ]
 }
