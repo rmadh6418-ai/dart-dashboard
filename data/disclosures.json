@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-10 07:44:19",
+  "updated_at": "2026-12-10 09:01:14",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261210800049",
+      "corp_name": "SK이노베이션",
+      "stock_code": "096770",
+      "report_nm": "풍문또는보도에대한해명(미확정)              ",
+      "rcept_dt": "20261210",
+      "flr_nm": "SK이노베이션",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800049"
+    },
     {
       "rcept_no": "20261209900708",
       "corp_name": "주성엔지니어링",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000156"
-    },
-    {
-      "rcept_no": "20261202000152",
-      "corp_name": "삼성증권",
-      "stock_code": "016360",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261202",
-      "flr_nm": "삼성증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000152"
     }
   ]
 }
