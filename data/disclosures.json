@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 09:01:00",
+  "updated_at": "2026-12-11 09:31:08",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,30 @@
       "market": "KOSPI 200",
       "sector": "화장품·의류",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800091"
+    },
+    {
+      "rcept_no": "20261211000042",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261211",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000042"
+    },
+    {
+      "rcept_no": "20261211000039",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261211",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000039"
     },
     {
       "rcept_no": "20261211000032",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000367"
-    },
-    {
-      "rcept_no": "20261203000366",
-      "corp_name": "SK증권",
-      "stock_code": "001510",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261203",
-      "flr_nm": "SK증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000366"
-    },
-    {
-      "rcept_no": "20261203000360",
-      "corp_name": "한화손해보험",
-      "stock_code": "000370",
-      "report_nm": "특수관계인에대한부동산매도",
-      "rcept_dt": "20261203",
-      "flr_nm": "한화손해보험",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "손해보험",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000360"
     }
   ]
 }
