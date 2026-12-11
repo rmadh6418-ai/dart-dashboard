@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-11 15:31:13",
+  "updated_at": "2026-12-11 16:01:03",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261211900668",
+      "corp_name": "서진시스템",
+      "stock_code": "178320",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "서진시스템",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900668"
+    },
     {
       "rcept_no": "20261211900543",
       "corp_name": "태광",
@@ -73,6 +85,78 @@
       "market": "KOSDAQ 150",
       "sector": "피팅·배관기자재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900242"
+    },
+    {
+      "rcept_no": "20261211800787",
+      "corp_name": "HD현대",
+      "stock_code": "267250",
+      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "HD현대",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800787"
+    },
+    {
+      "rcept_no": "20261211800774",
+      "corp_name": "HD한국조선해양",
+      "stock_code": "009540",
+      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "HD한국조선해양",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800774"
+    },
+    {
+      "rcept_no": "20261211800764",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "최대주주등소유주식변동신고서              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "미래에셋증권",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800764"
+    },
+    {
+      "rcept_no": "20261211800736",
+      "corp_name": "SK가스",
+      "stock_code": "018670",
+      "report_nm": "최대주주등소유주식변동신고서              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "SK가스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800736"
+    },
+    {
+      "rcept_no": "20261211800701",
+      "corp_name": "한화솔루션",
+      "stock_code": "009830",
+      "report_nm": "영업양수결정(종속회사의주요경영사항)              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "한화솔루션",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800701"
+    },
+    {
+      "rcept_no": "20261211800698",
+      "corp_name": "한화솔루션",
+      "stock_code": "009830",
+      "report_nm": "영업양도결정(종속회사의주요경영사항)              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "한화솔루션",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800698"
     },
     {
       "rcept_no": "20261211800691",
@@ -231,6 +315,30 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800091"
     },
     {
+      "rcept_no": "20261211000413",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261211",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000413"
+    },
+    {
+      "rcept_no": "20261211000408",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "[기재정정]증권발행실적보고서",
+      "rcept_dt": "20261211",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000408"
+    },
+    {
       "rcept_no": "20261211000400",
       "corp_name": "고영",
       "stock_code": "098460",
@@ -261,7 +369,7 @@
       "report_nm": "증권발행실적보고서",
       "rcept_dt": "20261211",
       "flr_nm": "NH투자증권",
-      "rm": "",
+      "rm": "정",
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000361"
@@ -5893,114 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000322"
-    },
-    {
-      "rcept_no": "20261204000315",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261204",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000315"
-    },
-    {
-      "rcept_no": "20261204000288",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261204",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000288"
-    },
-    {
-      "rcept_no": "20261204000276",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261204",
-      "flr_nm": "전성국",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000276"
-    },
-    {
-      "rcept_no": "20261204000265",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261204",
-      "flr_nm": "노용우",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000265"
-    },
-    {
-      "rcept_no": "20261204000261",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261204",
-      "flr_nm": "이지연",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000261"
-    },
-    {
-      "rcept_no": "20261204000256",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261204",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000256"
-    },
-    {
-      "rcept_no": "20261204000248",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261204",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000248"
-    },
-    {
-      "rcept_no": "20261204000237",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261204",
-      "flr_nm": "이정훈",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000237"
-    },
-    {
-      "rcept_no": "20261204000232",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261204",
-      "flr_nm": "이슬",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000232"
     }
   ]
 }
