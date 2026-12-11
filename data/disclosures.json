@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-10 20:31:12",
+  "updated_at": "2026-12-11 09:01:00",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261211800091",
+      "corp_name": "LG생활건강",
+      "stock_code": "051900",
+      "report_nm": "풍문또는보도에대한해명(미확정)              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "LG생활건강",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화장품·의류",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800091"
+    },
+    {
+      "rcept_no": "20261211000032",
+      "corp_name": "SK",
+      "stock_code": "034730",
+      "report_nm": "투자설명서",
+      "rcept_dt": "20261211",
+      "flr_nm": "SK",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000032"
+    },
+    {
+      "rcept_no": "20261201100013",
+      "corp_name": "SK",
+      "stock_code": "034730",
+      "report_nm": "효력발생안내( 2026.12.1. 제출 증권신고서(채무증권) )",
+      "rcept_dt": "20261211",
+      "flr_nm": "금융감독원",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201100013"
+    },
     {
       "rcept_no": "20261210901024",
       "corp_name": "엔켐",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "손해보험",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000360"
-    },
-    {
-      "rcept_no": "20261203000355",
-      "corp_name": "동진쎄미켐",
-      "stock_code": "005290",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261203",
-      "flr_nm": "동진홀딩스",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000355"
-    },
-    {
-      "rcept_no": "20261203000352",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
-      "rcept_dt": "20261203",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000352"
-    },
-    {
-      "rcept_no": "20261203000347",
-      "corp_name": "포스코퓨처엠",
-      "stock_code": "003670",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261203",
-      "flr_nm": "김무철",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000347"
     }
   ]
 }
