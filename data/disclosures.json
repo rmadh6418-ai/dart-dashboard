@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:30:55",
+  "updated_at": "2026-12-11 12:01:22",
   "total_count": 500,
   "disclosures": [
     {
@@ -39,6 +39,18 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900242"
     },
     {
+      "rcept_no": "20261211800354",
+      "corp_name": "S-Oil",
+      "stock_code": "010950",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "S-Oil",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800354"
+    },
+    {
       "rcept_no": "20261211800330",
       "corp_name": "HD현대중공업",
       "stock_code": "329180",
@@ -73,6 +85,30 @@
       "market": "KOSPI 200",
       "sector": "화장품·의류",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800091"
+    },
+    {
+      "rcept_no": "20261211000181",
+      "corp_name": "SK",
+      "stock_code": "034730",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261211",
+      "flr_nm": "SK",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000181"
+    },
+    {
+      "rcept_no": "20261211000179",
+      "corp_name": "엔켐",
+      "stock_code": "348370",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261211",
+      "flr_nm": "오정강",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000179"
     },
     {
       "rcept_no": "20261211000130",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800778"
-    },
-    {
-      "rcept_no": "20261203800504",
-      "corp_name": "BGF리테일",
-      "stock_code": "282330",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261203",
-      "flr_nm": "BGF리테일",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "음식료·유통",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800504"
-    },
-    {
-      "rcept_no": "20261203800487",
-      "corp_name": "HD현대",
-      "stock_code": "267250",
-      "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
-      "rcept_dt": "20261203",
-      "flr_nm": "HD현대",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800487"
-    },
-    {
-      "rcept_no": "20261203800468",
-      "corp_name": "HD한국조선해양",
-      "stock_code": "009540",
-      "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
-      "rcept_dt": "20261203",
-      "flr_nm": "HD한국조선해양",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800468"
     }
   ]
 }
