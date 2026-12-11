@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 18:01:00",
+  "updated_at": "2026-12-11 18:31:25",
   "total_count": 500,
   "disclosures": [
     {
@@ -181,6 +181,18 @@
       "market": "KOSPI 200",
       "sector": "화장품·의류",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801366"
+    },
+    {
+      "rcept_no": "20261211801339",
+      "corp_name": "대우건설",
+      "stock_code": "047040",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261211",
+      "flr_nm": "대우건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801339"
     },
     {
       "rcept_no": "20261211801296",
@@ -5989,18 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900235"
-    },
-    {
-      "rcept_no": "20261204900141",
-      "corp_name": "테크윙",
-      "stock_code": "089030",
-      "report_nm": "단일판매ㆍ공급계약체결(자율공시)              ",
-      "rcept_dt": "20261204",
-      "flr_nm": "테크윙",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900141"
     }
   ]
 }
