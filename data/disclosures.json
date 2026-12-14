@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-14 11:01:13",
+  "updated_at": "2026-12-14 11:31:17",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261214900248",
+      "corp_name": "지노믹트리",
+      "stock_code": "228760",
+      "report_nm": "기업설명회(IR)개최              ",
+      "rcept_dt": "20261214",
+      "flr_nm": "지노믹트리",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900248"
+    },
     {
       "rcept_no": "20261214900161",
       "corp_name": "성광벤드",
@@ -51,6 +63,18 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900114"
     },
     {
+      "rcept_no": "20261214800220",
+      "corp_name": "대우건설",
+      "stock_code": "047040",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261214",
+      "flr_nm": "대우건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800220"
+    },
+    {
       "rcept_no": "20261214800111",
       "corp_name": "토니모리",
       "stock_code": "214420",
@@ -85,6 +109,30 @@
       "market": "KOSPI 200",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005"
+    },
+    {
+      "rcept_no": "20261214000137",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261214",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000137"
+    },
+    {
+      "rcept_no": "20261214000135",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261214",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000135"
     },
     {
       "rcept_no": "20261214000128",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000184"
-    },
-    {
-      "rcept_no": "20261207000169",
-      "corp_name": "LG디스플레이",
-      "stock_code": "034220",
-      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "이승익",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000169"
-    },
-    {
-      "rcept_no": "20261207000166",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000166"
-    },
-    {
-      "rcept_no": "20261207000164",
-      "corp_name": "금양",
-      "stock_code": "001570",
-      "report_nm": "[기재정정]주요사항보고서(회사분할결정)",
-      "rcept_dt": "20261207",
-      "flr_nm": "금양",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000164"
-    },
-    {
-      "rcept_no": "20261207000156",
-      "corp_name": "삼성전기",
-      "stock_code": "009150",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "김종한",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000156"
     }
   ]
 }
