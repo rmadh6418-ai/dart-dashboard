@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-14 13:00:55",
+  "updated_at": "2026-12-14 13:33:32",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261214900321",
+      "corp_name": "한중엔시에스",
+      "stock_code": "107640",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261214",
+      "flr_nm": "한중엔시에스",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900321"
+    },
+    {
+      "rcept_no": "20261214900310",
+      "corp_name": "태웅",
+      "stock_code": "044490",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261214",
+      "flr_nm": "태웅",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "피팅·배관기자재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900310"
+    },
     {
       "rcept_no": "20261214900248",
       "corp_name": "지노믹트리",
@@ -109,6 +133,18 @@
       "market": "KOSPI 200",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005"
+    },
+    {
+      "rcept_no": "20261214000173",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261214",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000173"
     },
     {
       "rcept_no": "20261214000137",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000191"
-    },
-    {
-      "rcept_no": "20261207000189",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000189"
-    },
-    {
-      "rcept_no": "20261207000187",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000187"
-    },
-    {
-      "rcept_no": "20261207000184",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "농협금융지주",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000184"
     }
   ]
 }
