@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 14:00:56",
+  "updated_at": "2026-12-14 14:31:08",
   "total_count": 500,
   "disclosures": [
     {
@@ -87,6 +87,54 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900114"
     },
     {
+      "rcept_no": "20261214800501",
+      "corp_name": "셀트리온",
+      "stock_code": "068270",
+      "report_nm": "풍문또는보도에대한해명(미확정)              ",
+      "rcept_dt": "20261214",
+      "flr_nm": "셀트리온",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800501"
+    },
+    {
+      "rcept_no": "20261214800436",
+      "corp_name": "엘앤에프",
+      "stock_code": "066970",
+      "report_nm": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
+      "rcept_dt": "20261214",
+      "flr_nm": "엘앤에프",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800436"
+    },
+    {
+      "rcept_no": "20261214800429",
+      "corp_name": "엘앤에프",
+      "stock_code": "066970",
+      "report_nm": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
+      "rcept_dt": "20261214",
+      "flr_nm": "엘앤에프",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800429"
+    },
+    {
+      "rcept_no": "20261214800416",
+      "corp_name": "현대오토에버",
+      "stock_code": "307950",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261214",
+      "flr_nm": "현대오토에버",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800416"
+    },
+    {
       "rcept_no": "20261214800337",
       "corp_name": "한국타이어앤테크놀로지",
       "stock_code": "161390",
@@ -157,6 +205,30 @@
       "market": "KOSPI 200",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005"
+    },
+    {
+      "rcept_no": "20261214000209",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261214",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000209"
+    },
+    {
+      "rcept_no": "20261214000207",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261214",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000207"
     },
     {
       "rcept_no": "20261214000190",
@@ -5929,78 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "인터넷·게임·플랫폼",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000266"
-    },
-    {
-      "rcept_no": "20261207000258",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "김춘호",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000258"
-    },
-    {
-      "rcept_no": "20261207000257",
-      "corp_name": "ISC",
-      "stock_code": "095340",
-      "report_nm": "주식등의대량보유상황보고서(약식)",
-      "rcept_dt": "20261207",
-      "flr_nm": "GICPrivateLimited",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000257"
-    },
-    {
-      "rcept_no": "20261207000253",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "윤종현",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000253"
-    },
-    {
-      "rcept_no": "20261207000246",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "현동수",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000246"
-    },
-    {
-      "rcept_no": "20261207000242",
-      "corp_name": "보로노이",
-      "stock_code": "310210",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261207",
-      "flr_nm": "김현태",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000242"
-    },
-    {
-      "rcept_no": "20261207000237",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "조수란",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000237"
     }
   ]
 }
