@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-13 20:08:19",
+  "updated_at": "2026-12-14 09:01:19",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261214800005",
+      "corp_name": "셀트리온",
+      "stock_code": "068270",
+      "report_nm": "투자판단관련주요경영사항              (CTP6 SC(허쥬마 피하주사 제형) 유럽의약품청(EMA) 산하 약물사용자문위원회(CHMP) 판매 승인 권고 획득)",
+      "rcept_dt": "20261214",
+      "flr_nm": "셀트리온",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005"
+    },
+    {
+      "rcept_no": "20261214000021",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261214",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000021"
+    },
+    {
+      "rcept_no": "20261214000015",
+      "corp_name": "한국금융지주",
+      "stock_code": "071050",
+      "report_nm": "투자설명서",
+      "rcept_dt": "20261214",
+      "flr_nm": "한국금융지주",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000015"
+    },
+    {
+      "rcept_no": "20261202100027",
+      "corp_name": "한국금융지주",
+      "stock_code": "071050",
+      "report_nm": "효력발생안내( 2026.12.2. 제출 증권신고서(채무증권) )",
+      "rcept_dt": "20261214",
+      "flr_nm": "금융감독원",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202100027"
+    },
     {
       "rcept_no": "20261211901335",
       "corp_name": "에이비엘바이오",
@@ -5953,54 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900650"
-    },
-    {
-      "rcept_no": "20261204900647",
-      "corp_name": "심텍",
-      "stock_code": "222800",
-      "report_nm": "증권발행결과(자율공시)              ",
-      "rcept_dt": "20261204",
-      "flr_nm": "심텍",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900647"
-    },
-    {
-      "rcept_no": "20261204900485",
-      "corp_name": "피엔티",
-      "stock_code": "137400",
-      "report_nm": "기업설명회(IR)개최              ",
-      "rcept_dt": "20261204",
-      "flr_nm": "피엔티",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900485"
-    },
-    {
-      "rcept_no": "20261204900395",
-      "corp_name": "디케이락",
-      "stock_code": "105740",
-      "report_nm": "주식매수선택권행사              ",
-      "rcept_dt": "20261204",
-      "flr_nm": "디케이락",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "피팅·배관기자재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900395"
-    },
-    {
-      "rcept_no": "20261204900235",
-      "corp_name": "새빗켐",
-      "stock_code": "107600",
-      "report_nm": "임시주주총회결과              ",
-      "rcept_dt": "20261204",
-      "flr_nm": "새빗켐",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900235"
     }
   ]
 }
