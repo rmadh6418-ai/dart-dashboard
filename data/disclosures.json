@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 13:33:32",
+  "updated_at": "2026-12-14 14:00:56",
   "total_count": 500,
   "disclosures": [
     {
@@ -87,6 +87,30 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900114"
     },
     {
+      "rcept_no": "20261214800337",
+      "corp_name": "한국타이어앤테크놀로지",
+      "stock_code": "161390",
+      "report_nm": "기타경영사항(자율공시)              (배당기준일 안내)",
+      "rcept_dt": "20261214",
+      "flr_nm": "한국타이어앤테크놀로지",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800337"
+    },
+    {
+      "rcept_no": "20261214800323",
+      "corp_name": "대우건설",
+      "stock_code": "047040",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261214",
+      "flr_nm": "대우건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800323"
+    },
+    {
       "rcept_no": "20261214800220",
       "corp_name": "대우건설",
       "stock_code": "047040",
@@ -133,6 +157,54 @@
       "market": "KOSPI 200",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005"
+    },
+    {
+      "rcept_no": "20261214000190",
+      "corp_name": "엔켐",
+      "stock_code": "348370",
+      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261214",
+      "flr_nm": "오정강",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000190"
+    },
+    {
+      "rcept_no": "20261214000187",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261214",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000187"
+    },
+    {
+      "rcept_no": "20261214000185",
+      "corp_name": "엔켐",
+      "stock_code": "348370",
+      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261214",
+      "flr_nm": "와이어트그룹",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000185"
+    },
+    {
+      "rcept_no": "20261214000178",
+      "corp_name": "엔켐",
+      "stock_code": "348370",
+      "report_nm": "[기재정정]주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261214",
+      "flr_nm": "와이어트그룹",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000178"
     },
     {
       "rcept_no": "20261214000173",
@@ -5929,78 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "인터넷·게임·플랫폼",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000237"
-    },
-    {
-      "rcept_no": "20261207000231",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "노병석",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000231"
-    },
-    {
-      "rcept_no": "20261207000229",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000229"
-    },
-    {
-      "rcept_no": "20261207000224",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "최동진",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000224"
-    },
-    {
-      "rcept_no": "20261207000213",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000213"
-    },
-    {
-      "rcept_no": "20261207000203",
-      "corp_name": "에스엘",
-      "stock_code": "005850",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "김유진",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000203"
-    },
-    {
-      "rcept_no": "20261207000191",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261207",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000191"
     }
   ]
 }
