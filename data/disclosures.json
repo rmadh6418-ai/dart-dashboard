@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-15 13:01:08",
+  "updated_at": "2026-12-15 13:30:59",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261215900527",
+      "corp_name": "안랩",
+      "stock_code": "053800",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "안랩",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "게임·소프트웨어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900527"
+    },
+    {
+      "rcept_no": "20261215900480",
+      "corp_name": "디어유",
+      "stock_code": "376300",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "디어유",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "엔터·미디어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900480"
+    },
+    {
+      "rcept_no": "20261215900472",
+      "corp_name": "디케이락",
+      "stock_code": "105740",
+      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "디케이락",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "피팅·배관기자재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900472"
+    },
+    {
+      "rcept_no": "20261215900469",
+      "corp_name": "디케이락",
+      "stock_code": "105740",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "디케이락",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "피팅·배관기자재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900469"
+    },
     {
       "rcept_no": "20261215900359",
       "corp_name": "이오테크닉스",
@@ -169,6 +217,18 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900058"
+    },
+    {
+      "rcept_no": "20261215800492",
+      "corp_name": "해성디에스",
+      "stock_code": "195870",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "해성디에스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800492"
     },
     {
       "rcept_no": "20261215800417",
@@ -409,6 +469,18 @@
       "market": "KOSPI 200",
       "sector": "음식료·유통",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800106"
+    },
+    {
+      "rcept_no": "20261215000117",
+      "corp_name": "서울보증보험",
+      "stock_code": "031210",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261215",
+      "flr_nm": "예금보험공사",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "손해보험",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000117"
     },
     {
       "rcept_no": "20261215000085",
@@ -5929,78 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "인터넷·게임·플랫폼",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000199"
-    },
-    {
-      "rcept_no": "20261208000197",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261208",
-      "flr_nm": "카카오",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000197"
-    },
-    {
-      "rcept_no": "20261208000195",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261208",
-      "flr_nm": "카카오",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000195"
-    },
-    {
-      "rcept_no": "20261208000194",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261208",
-      "flr_nm": "카카오",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000194"
-    },
-    {
-      "rcept_no": "20261208000192",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261208",
-      "flr_nm": "카카오",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000192"
-    },
-    {
-      "rcept_no": "20261208000189",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261208",
-      "flr_nm": "카카오",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000189"
-    },
-    {
-      "rcept_no": "20261208000181",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261208",
-      "flr_nm": "카카오",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000181"
     }
   ]
 }
