@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-15 15:31:07",
+  "updated_at": "2026-12-15 16:01:02",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261215901057",
+      "corp_name": "넥슨게임즈",
+      "stock_code": "225570",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "넥슨게임즈",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "게임·소프트웨어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901057"
+    },
+    {
+      "rcept_no": "20261215901019",
+      "corp_name": "카카오게임즈",
+      "stock_code": "293490",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "카카오게임즈",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "게임·소프트웨어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901019"
+    },
     {
       "rcept_no": "20261215900976",
       "corp_name": "성일하이텍",
@@ -339,6 +363,30 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900058"
     },
     {
+      "rcept_no": "20261215801158",
+      "corp_name": "효성",
+      "stock_code": "004800",
+      "report_nm": "대표이사(대표집행임원)변경(안내공시)              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "효성",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "원전·전력인프라",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801158"
+    },
+    {
+      "rcept_no": "20261215801055",
+      "corp_name": "고려아연",
+      "stock_code": "010130",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "고려아연",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "철강·금속",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801055"
+    },
+    {
       "rcept_no": "20261215800840",
       "corp_name": "현대건설",
       "stock_code": "000720",
@@ -637,6 +685,30 @@
       "market": "KOSPI 200",
       "sector": "음식료·유통",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800106"
+    },
+    {
+      "rcept_no": "20261215000288",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261215",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000288"
+    },
+    {
+      "rcept_no": "20261215000283",
+      "corp_name": "넥슨게임즈",
+      "stock_code": "225570",
+      "report_nm": "주식매수선택권부여에관한신고",
+      "rcept_dt": "20261215",
+      "flr_nm": "넥슨게임즈",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "게임·소프트웨어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000283"
     },
     {
       "rcept_no": "20261215000221",
@@ -5929,78 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000009"
-    },
-    {
-      "rcept_no": "20261208900723",
-      "corp_name": "와이지엔터테인먼트",
-      "stock_code": "122870",
-      "report_nm": "기업설명회(IR)개최              ",
-      "rcept_dt": "20261208",
-      "flr_nm": "와이지엔터테인먼트",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900723"
-    },
-    {
-      "rcept_no": "20261208900552",
-      "corp_name": "팸텍",
-      "stock_code": "271830",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261208",
-      "flr_nm": "팸텍",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900552"
-    },
-    {
-      "rcept_no": "20261208900549",
-      "corp_name": "팸텍",
-      "stock_code": "271830",
-      "report_nm": "주주총회소집결의              ",
-      "rcept_dt": "20261208",
-      "flr_nm": "팸텍",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900549"
-    },
-    {
-      "rcept_no": "20261208900544",
-      "corp_name": "팸텍",
-      "stock_code": "271830",
-      "report_nm": "주식병합결정              ",
-      "rcept_dt": "20261208",
-      "flr_nm": "팸텍",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900544"
-    },
-    {
-      "rcept_no": "20261208800680",
-      "corp_name": "대한조선",
-      "stock_code": "439260",
-      "report_nm": "임시주주총회결과              ",
-      "rcept_dt": "20261208",
-      "flr_nm": "대한조선",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800680"
-    },
-    {
-      "rcept_no": "20261208800679",
-      "corp_name": "신세계",
-      "stock_code": "004170",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261208",
-      "flr_nm": "신세계",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "음식료·유통",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800679"
     }
   ]
 }
