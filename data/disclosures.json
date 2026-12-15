@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-15 10:31:13",
+  "updated_at": "2026-12-15 11:03:21",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261215900232",
+      "corp_name": "메디톡스",
+      "stock_code": "086900",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "메디톡스",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900232"
+    },
     {
       "rcept_no": "20261215900230",
       "corp_name": "테크윙",
@@ -109,6 +121,54 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900058"
+    },
+    {
+      "rcept_no": "20261215800286",
+      "corp_name": "기아",
+      "stock_code": "000270",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "기아",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800286"
+    },
+    {
+      "rcept_no": "20261215800280",
+      "corp_name": "아모레퍼시픽",
+      "stock_code": "090430",
+      "report_nm": "기타경영사항(자율공시)              (배당기준일 안내)",
+      "rcept_dt": "20261215",
+      "flr_nm": "아모레퍼시픽",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화장품·의류",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800280"
+    },
+    {
+      "rcept_no": "20261215800244",
+      "corp_name": "하이트진로",
+      "stock_code": "000080",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "하이트진로",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "음식료·유통",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800244"
+    },
+    {
+      "rcept_no": "20261215800210",
+      "corp_name": "팬오션",
+      "stock_code": "028670",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "팬오션",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800210"
     },
     {
       "rcept_no": "20261215800180",
@@ -5941,66 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000112"
-    },
-    {
-      "rcept_no": "20261208000110",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261208",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000110"
-    },
-    {
-      "rcept_no": "20261208000109",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261208",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000109"
-    },
-    {
-      "rcept_no": "20261208000107",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261208",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000107"
-    },
-    {
-      "rcept_no": "20261208000106",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "일괄신고추가서류(기타파생결합사채)",
-      "rcept_dt": "20261208",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000106"
-    },
-    {
-      "rcept_no": "20261208000104",
-      "corp_name": "신세계",
-      "stock_code": "004170",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcept_dt": "20261208",
-      "flr_nm": "신세계",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "음식료·유통",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000104"
     }
   ]
 }
