@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-15 10:01:14",
+  "updated_at": "2026-12-15 10:31:13",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261215900230",
+      "corp_name": "테크윙",
+      "stock_code": "089030",
+      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "테크윙",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900230"
+    },
+    {
+      "rcept_no": "20261215900225",
+      "corp_name": "테크윙",
+      "stock_code": "089030",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "테크윙",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900225"
+    },
+    {
+      "rcept_no": "20261215900203",
+      "corp_name": "아이패밀리에스씨",
+      "stock_code": "114840",
+      "report_nm": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+      "rcept_dt": "20261215",
+      "flr_nm": "아이패밀리에스씨",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "미용의료·화장품",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900203"
+    },
+    {
+      "rcept_no": "20261215900183",
+      "corp_name": "씨엠티엑스",
+      "stock_code": "388210",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "씨엠티엑스",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900183"
+    },
+    {
+      "rcept_no": "20261215900165",
+      "corp_name": "아이패밀리에스씨",
+      "stock_code": "114840",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "아이패밀리에스씨",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "미용의료·화장품",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900165"
+    },
     {
       "rcept_no": "20261215900146",
       "corp_name": "에스피지",
@@ -49,6 +109,30 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900058"
+    },
+    {
+      "rcept_no": "20261215800180",
+      "corp_name": "한올바이오파마",
+      "stock_code": "009420",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "한올바이오파마",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800180"
+    },
+    {
+      "rcept_no": "20261215800156",
+      "corp_name": "한미반도체",
+      "stock_code": "042700",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "한미반도체",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800156"
     },
     {
       "rcept_no": "20261215800135",
@@ -5917,90 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "음식료·유통",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000104"
-    },
-    {
-      "rcept_no": "20261208000103",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
-      "rcept_dt": "20261208",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000103"
-    },
-    {
-      "rcept_no": "20261208000090",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "일괄신고추가서류(파생결합증권-주식워런트증권)",
-      "rcept_dt": "20261208",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000090"
-    },
-    {
-      "rcept_no": "20261208000083",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "일괄신고서(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261208",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000083"
-    },
-    {
-      "rcept_no": "20261208000079",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "일괄신고서(기타파생결합사채)",
-      "rcept_dt": "20261208",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000079"
-    },
-    {
-      "rcept_no": "20261208000057",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261208",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000057"
-    },
-    {
-      "rcept_no": "20261208000052",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261208",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000052"
-    },
-    {
-      "rcept_no": "20261208000043",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261208",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000043"
     }
   ]
 }
