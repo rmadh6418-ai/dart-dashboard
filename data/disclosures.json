@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-15 09:01:19",
+  "updated_at": "2026-12-15 09:31:06",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261215900058",
+      "corp_name": "ISC",
+      "stock_code": "095340",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "ISC",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900058"
+    },
     {
       "rcept_no": "20261214901003",
       "corp_name": "JYP Ent.",
@@ -5989,18 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "엔터·미디어",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900435"
-    },
-    {
-      "rcept_no": "20261207900427",
-      "corp_name": "올릭스",
-      "stock_code": "226950",
-      "report_nm": "투자판단관련주요경영사항(임상시험결과)              (OLX75016(비알코올성지방간염 치료제)의 제1상 임상시험 결과보고서(CSR) 수령)",
-      "rcept_dt": "20261207",
-      "flr_nm": "올릭스",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900427"
     }
   ]
 }
