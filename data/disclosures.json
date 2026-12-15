@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-15 14:01:25",
+  "updated_at": "2026-12-15 14:30:50",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261215900752",
+      "corp_name": "원텍",
+      "stock_code": "336570",
+      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "원텍",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "미용의료·화장품",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900752"
+    },
+    {
+      "rcept_no": "20261215900748",
+      "corp_name": "원텍",
+      "stock_code": "336570",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "원텍",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "미용의료·화장품",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900748"
+    },
+    {
+      "rcept_no": "20261215900657",
+      "corp_name": "윤성에프앤씨",
+      "stock_code": "372170",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "윤성에프앤씨",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900657"
+    },
     {
       "rcept_no": "20261215900618",
       "corp_name": "이오테크닉스",
@@ -529,6 +565,18 @@
       "market": "KOSPI 200",
       "sector": "음식료·유통",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800106"
+    },
+    {
+      "rcept_no": "20261215000159",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261215",
+      "flr_nm": "이슬",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000159"
     },
     {
       "rcept_no": "20261215000123",
@@ -5953,54 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "게임·소프트웨어",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000364"
-    },
-    {
-      "rcept_no": "20261208000346",
-      "corp_name": "대한조선",
-      "stock_code": "439260",
-      "report_nm": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
-      "rcept_dt": "20261208",
-      "flr_nm": "대한조선",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000346"
-    },
-    {
-      "rcept_no": "20261208000322",
-      "corp_name": "한국금융지주",
-      "stock_code": "071050",
-      "report_nm": "[발행조건확정]증권신고서(채무증권)",
-      "rcept_dt": "20261208",
-      "flr_nm": "한국금융지주",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000322"
-    },
-    {
-      "rcept_no": "20261208000316",
-      "corp_name": "한국금융지주",
-      "stock_code": "071050",
-      "report_nm": "[기재정정]증권신고서(채무증권)",
-      "rcept_dt": "20261208",
-      "flr_nm": "한국금융지주",
-      "rm": "정",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000316"
-    },
-    {
-      "rcept_no": "20261208000287",
-      "corp_name": "서울보증보험",
-      "stock_code": "031210",
-      "report_nm": "주주총회소집공고",
-      "rcept_dt": "20261208",
-      "flr_nm": "서울보증보험",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "손해보험",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000287"
     }
   ]
 }
