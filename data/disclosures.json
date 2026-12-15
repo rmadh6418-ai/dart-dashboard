@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 17:31:14",
+  "updated_at": "2026-12-15 18:01:05",
   "total_count": 500,
   "disclosures": [
     {
@@ -445,6 +445,30 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900058"
+    },
+    {
+      "rcept_no": "20261215801767",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "[첨부정정]기업지배구조보고서공시(연차보고서)              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "키움증권",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801767"
+    },
+    {
+      "rcept_no": "20261215801716",
+      "corp_name": "SK",
+      "stock_code": "034730",
+      "report_nm": "[기재정정]주식소각결정              ",
+      "rcept_dt": "20261215",
+      "flr_nm": "SK",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801716"
     },
     {
       "rcept_no": "20261215801680",
@@ -1021,6 +1045,42 @@
       "market": "KOSPI 200",
       "sector": "음식료·유통",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800106"
+    },
+    {
+      "rcept_no": "20261215000492",
+      "corp_name": "에브리봇",
+      "stock_code": "270660",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261215",
+      "flr_nm": "정우철",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "로봇·자동화",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000492"
+    },
+    {
+      "rcept_no": "20261215000484",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "[기재정정]반기보고서 (2026.06)",
+      "rcept_dt": "20261215",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000484"
+    },
+    {
+      "rcept_no": "20261215000482",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "[기재정정]사업보고서 (2025.12)",
+      "rcept_dt": "20261215",
+      "flr_nm": "키움증권",
+      "rm": "연",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000482"
     },
     {
       "rcept_no": "20261215000452",
@@ -5941,66 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000505"
-    },
-    {
-      "rcept_no": "20261209000497",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261209",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000497"
-    },
-    {
-      "rcept_no": "20261209000491",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261209",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000491"
-    },
-    {
-      "rcept_no": "20261209000488",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "일괄신고추가서류",
-      "rcept_dt": "20261209",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000488"
-    },
-    {
-      "rcept_no": "20261209000483",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "주요사항보고서(회생절차개시신청)",
-      "rcept_dt": "20261209",
-      "flr_nm": "엔켐",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000483"
-    },
-    {
-      "rcept_no": "20261209000475",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261209",
-      "flr_nm": "이상락",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475"
     }
   ]
 }
