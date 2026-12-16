@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-16 10:31:11",
+  "updated_at": "2026-12-16 11:01:16",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261216900393",
+      "corp_name": "리노공업",
+      "stock_code": "058470",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261216",
+      "flr_nm": "리노공업",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900393"
+    },
+    {
+      "rcept_no": "20261216900372",
+      "corp_name": "에코프로에이치엔",
+      "stock_code": "383310",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261216",
+      "flr_nm": "에코프로에이치엔",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900372"
+    },
+    {
+      "rcept_no": "20261216900355",
+      "corp_name": "실리콘투",
+      "stock_code": "257720",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261216",
+      "flr_nm": "실리콘투",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "미용의료·화장품",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900355"
+    },
     {
       "rcept_no": "20261216900231",
       "corp_name": "새빗켐",
@@ -205,6 +241,18 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800082"
+    },
+    {
+      "rcept_no": "20261216000088",
+      "corp_name": "삼성증권",
+      "stock_code": "016360",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261216",
+      "flr_nm": "삼성증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000088"
     },
     {
       "rcept_no": "20261216000019",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800616"
-    },
-    {
-      "rcept_no": "20261209800601",
-      "corp_name": "카카오뱅크",
-      "stock_code": "323410",
-      "report_nm": "기타경영사항(자율공시)              ",
-      "rcept_dt": "20261209",
-      "flr_nm": "카카오뱅크",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800601"
-    },
-    {
-      "rcept_no": "20261209800598",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "최대주주등소유주식변동신고서              ",
-      "rcept_dt": "20261209",
-      "flr_nm": "삼성전자",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598"
-    },
-    {
-      "rcept_no": "20261209800562",
-      "corp_name": "현대로템",
-      "stock_code": "064350",
-      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261209",
-      "flr_nm": "현대로템",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "방위산업·우주항공",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800562"
-    },
-    {
-      "rcept_no": "20261209800548",
-      "corp_name": "한화에어로스페이스",
-      "stock_code": "012450",
-      "report_nm": "풍문또는보도에대한해명(미확정)              ",
-      "rcept_dt": "20261209",
-      "flr_nm": "한화에어로스페이스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "방위산업·우주항공",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800548"
     }
   ]
 }
