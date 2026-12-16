@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-16 09:01:14",
+  "updated_at": "2026-12-16 09:31:11",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261216900088",
+      "corp_name": "삼화네트웍스",
+      "stock_code": "046390",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261216",
+      "flr_nm": "삼화네트웍스",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "엔터·미디어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900088"
+    },
     {
       "rcept_no": "20261216900049",
       "corp_name": "로보스타",
@@ -13,6 +25,42 @@
       "market": "KOSDAQ 150",
       "sector": "로봇·자동화",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900049"
+    },
+    {
+      "rcept_no": "20261216800090",
+      "corp_name": "동국제강",
+      "stock_code": "460860",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261216",
+      "flr_nm": "동국제강",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "철강·금속",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800090"
+    },
+    {
+      "rcept_no": "20261216800082",
+      "corp_name": "한화오션",
+      "stock_code": "042660",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261216",
+      "flr_nm": "한화오션",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800082"
+    },
+    {
+      "rcept_no": "20261216000019",
+      "corp_name": "고려아연",
+      "stock_code": "010130",
+      "report_nm": "[기재정정]주요사항보고서(소송등의제기)",
+      "rcept_dt": "20261216",
+      "flr_nm": "고려아연",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "철강·금속",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000019"
     },
     {
       "rcept_no": "20261216000002",
@@ -33,7 +81,7 @@
       "report_nm": "[기재정정]주요사항보고서(소송등의제기)",
       "rcept_dt": "20261216",
       "flr_nm": "고려아연",
-      "rm": "",
+      "rm": "정",
       "market": "KOSPI 200",
       "sector": "철강·금속",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000001"
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800092"
-    },
-    {
-      "rcept_no": "20261209800011",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "유상증자결정(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261209",
-      "flr_nm": "삼성전자",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011"
-    },
-    {
-      "rcept_no": "20261209800009",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261209",
-      "flr_nm": "삼성전자",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009"
-    },
-    {
-      "rcept_no": "20261209800008",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "타법인주식및출자증권취득결정              ",
-      "rcept_dt": "20261209",
-      "flr_nm": "삼성전자",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
-    },
-    {
-      "rcept_no": "20261209000518",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261209",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000518"
     }
   ]
 }
