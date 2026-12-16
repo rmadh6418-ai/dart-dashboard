@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-16 01:22:02",
+  "updated_at": "2026-12-16 09:01:14",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261216900049",
+      "corp_name": "로보스타",
+      "stock_code": "090360",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_dt": "20261216",
+      "flr_nm": "로보스타",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "로봇·자동화",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900049"
+    },
+    {
+      "rcept_no": "20261216000002",
+      "corp_name": "카카오페이",
+      "stock_code": "377300",
+      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등거래계획보고서",
+      "rcept_dt": "20261216",
+      "flr_nm": "AlipaySingaporeHoldingPte.Ltd.",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000002"
+    },
+    {
+      "rcept_no": "20261216000001",
+      "corp_name": "고려아연",
+      "stock_code": "010130",
+      "report_nm": "[기재정정]주요사항보고서(소송등의제기)",
+      "rcept_dt": "20261216",
+      "flr_nm": "고려아연",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "철강·금속",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000001"
+    },
     {
       "rcept_no": "20261215901556",
       "corp_name": "뉴로메카",
@@ -1329,7 +1365,7 @@
       "report_nm": "임원ㆍ주요주주특정증권등거래계획보고서",
       "rcept_dt": "20261215",
       "flr_nm": "AlipaySingaporeHoldingPte.Ltd.",
-      "rm": "",
+      "rm": "정",
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000365"
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000518"
-    },
-    {
-      "rcept_no": "20261209000515",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261209",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000515"
-    },
-    {
-      "rcept_no": "20261209000514",
-      "corp_name": "더블유씨피",
-      "stock_code": "393890",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261209",
-      "flr_nm": "W-SCOPECORPORATION",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000514"
-    },
-    {
-      "rcept_no": "20261209000505",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261209",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000505"
     }
   ]
 }
