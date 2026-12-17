@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-17 09:31:10",
+  "updated_at": "2026-12-17 10:00:58",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261217900104",
+      "corp_name": "HK이노엔",
+      "stock_code": "195940",
+      "report_nm": "투자판단관련주요경영사항              (케이캡(tegoprazan) 유럽 기술수출 계약 체결)",
+      "rcept_dt": "20261217",
+      "flr_nm": "HK이노엔",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
+    },
     {
       "rcept_no": "20261217000003",
       "corp_name": "엘앤씨바이오",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "화학·에너지",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800354"
-    },
-    {
-      "rcept_no": "20261211800330",
-      "corp_name": "HD현대중공업",
-      "stock_code": "329180",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "HD현대중공업",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800330"
     }
   ]
 }
