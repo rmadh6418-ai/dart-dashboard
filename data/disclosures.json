@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-16 20:31:18",
+  "updated_at": "2026-12-17 09:01:20",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261217000003",
+      "corp_name": "엘앤씨바이오",
+      "stock_code": "290650",
+      "report_nm": "주식등의대량보유상황보고서(약식)",
+      "rcept_dt": "20261217",
+      "flr_nm": "나우IB",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000003"
+    },
     {
       "rcept_no": "20261216901861",
       "corp_name": "팸텍",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800330"
-    },
-    {
-      "rcept_no": "20261211800322",
-      "corp_name": "POSCO홀딩스",
-      "stock_code": "005490",
-      "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "POSCO홀딩스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800322"
     }
   ]
 }
