@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-17 15:00:58",
+  "updated_at": "2026-12-17 15:30:51",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261217900363",
+      "corp_name": "디어유",
+      "stock_code": "376300",
+      "report_nm": "임시주주총회결과              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "디어유",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "엔터·미디어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900363"
+    },
     {
       "rcept_no": "20261217900259",
       "corp_name": "지투지바이오",
@@ -25,6 +37,18 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
+    },
+    {
+      "rcept_no": "20261217800431",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "현금ㆍ현물배당결정              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "키움증권",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800431"
     },
     {
       "rcept_no": "20261217800351",
@@ -109,6 +133,42 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800181"
+    },
+    {
+      "rcept_no": "20261217000373",
+      "corp_name": "성일하이텍",
+      "stock_code": "365340",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261217",
+      "flr_nm": "염광현",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000373"
+    },
+    {
+      "rcept_no": "20261217000346",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261217",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000346"
+    },
+    {
+      "rcept_no": "20261217000343",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "주요사항보고서(자기주식취득결정)",
+      "rcept_dt": "20261217",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000343"
     },
     {
       "rcept_no": "20261217000332",
@@ -5941,66 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "원전·전력인프라",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801254"
-    },
-    {
-      "rcept_no": "20261211801243",
-      "corp_name": "영원무역",
-      "stock_code": "111770",
-      "report_nm": "금전대여결정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "영원무역",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화장품·의류",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801243"
-    },
-    {
-      "rcept_no": "20261211801239",
-      "corp_name": "코스맥스",
-      "stock_code": "192820",
-      "report_nm": "타법인주식및출자증권취득결정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "코스맥스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화장품·의류",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801239"
-    },
-    {
-      "rcept_no": "20261211801214",
-      "corp_name": "코스맥스",
-      "stock_code": "192820",
-      "report_nm": "금전대여결정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "코스맥스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화장품·의류",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801214"
-    },
-    {
-      "rcept_no": "20261211801208",
-      "corp_name": "한국카본",
-      "stock_code": "017960",
-      "report_nm": "풍문또는보도에대한해명(미확정)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "한국카본",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801208"
-    },
-    {
-      "rcept_no": "20261211801196",
-      "corp_name": "코스맥스",
-      "stock_code": "192820",
-      "report_nm": "금전대여결정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "코스맥스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화장품·의류",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801196"
     }
   ]
 }
