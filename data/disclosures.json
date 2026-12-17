@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:00:57",
+  "updated_at": "2026-12-17 11:33:24",
   "total_count": 500,
   "disclosures": [
     {
@@ -25,6 +25,18 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800181"
+    },
+    {
+      "rcept_no": "20261217000192",
+      "corp_name": "테크윙",
+      "stock_code": "089030",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+      "rcept_dt": "20261217",
+      "flr_nm": "테크윙",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000192"
     },
     {
       "rcept_no": "20261217000180",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800684"
-    },
-    {
-      "rcept_no": "20261211800660",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
-      "rcept_dt": "20261211",
-      "flr_nm": "미래에셋증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800660"
     }
   ]
 }
