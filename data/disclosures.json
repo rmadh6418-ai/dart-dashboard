@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:31:08",
+  "updated_at": "2026-12-17 17:01:23",
   "total_count": 500,
   "disclosures": [
     {
@@ -37,6 +37,42 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
+    },
+    {
+      "rcept_no": "20261217800692",
+      "corp_name": "효성",
+      "stock_code": "004800",
+      "report_nm": "타법인주식및출자증권취득결정(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "효성",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "원전·전력인프라",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800692"
+    },
+    {
+      "rcept_no": "20261217800690",
+      "corp_name": "SK이노베이션",
+      "stock_code": "096770",
+      "report_nm": "타법인주식및출자증권처분결정              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "SK이노베이션",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800690"
+    },
+    {
+      "rcept_no": "20261217800646",
+      "corp_name": "한화엔진",
+      "stock_code": "082740",
+      "report_nm": "임시주주총회결과              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "한화엔진",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800646"
     },
     {
       "rcept_no": "20261217800635",
@@ -183,13 +219,73 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800181"
     },
     {
+      "rcept_no": "20261217000524",
+      "corp_name": "대신증권",
+      "stock_code": "003540",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261217",
+      "flr_nm": "대신증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000524"
+    },
+    {
+      "rcept_no": "20261217000520",
+      "corp_name": "대신증권",
+      "stock_code": "003540",
+      "report_nm": "일괄신고추가서류(기타파생결합사채)",
+      "rcept_dt": "20261217",
+      "flr_nm": "대신증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000520"
+    },
+    {
+      "rcept_no": "20261217000501",
+      "corp_name": "성일하이텍",
+      "stock_code": "365340",
+      "report_nm": "[기재정정]주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261217",
+      "flr_nm": "이강명",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000501"
+    },
+    {
+      "rcept_no": "20261217000493",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261217",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000493"
+    },
+    {
+      "rcept_no": "20261217000486",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "[기재정정]일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261217",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000486"
+    },
+    {
       "rcept_no": "20261217000426",
       "corp_name": "성일하이텍",
       "stock_code": "365340",
       "report_nm": "주식등의대량보유상황보고서(일반)",
       "rcept_dt": "20261217",
       "flr_nm": "이강명",
-      "rm": "",
+      "rm": "정",
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000426"
@@ -465,7 +561,7 @@
       "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
       "rcept_dt": "20261217",
       "flr_nm": "미래에셋증권",
-      "rm": "",
+      "rm": "정",
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000272"
@@ -5905,102 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000015"
-    },
-    {
-      "rcept_no": "20261202100027",
-      "corp_name": "한국금융지주",
-      "stock_code": "071050",
-      "report_nm": "효력발생안내( 2026.12.2. 제출 증권신고서(채무증권) )",
-      "rcept_dt": "20261214",
-      "flr_nm": "금융감독원",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202100027"
-    },
-    {
-      "rcept_no": "20261211901335",
-      "corp_name": "에이비엘바이오",
-      "stock_code": "298380",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "에이비엘바이오",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901335"
-    },
-    {
-      "rcept_no": "20261211901264",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "[기재정정]사채원리금미지급발생              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "엔켐",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901264"
-    },
-    {
-      "rcept_no": "20261211900869",
-      "corp_name": "이녹스첨단소재",
-      "stock_code": "272290",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "이녹스첨단소재",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900869"
-    },
-    {
-      "rcept_no": "20261211900861",
-      "corp_name": "이녹스첨단소재",
-      "stock_code": "272290",
-      "report_nm": "유상증자결정(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "이녹스첨단소재",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900861"
-    },
-    {
-      "rcept_no": "20261211900854",
-      "corp_name": "리가켐바이오",
-      "stock_code": "141080",
-      "report_nm": "대표이사변경              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "리가켐바이오",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900854"
-    },
-    {
-      "rcept_no": "20261211900837",
-      "corp_name": "파크시스템스",
-      "stock_code": "140860",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "파크시스템스",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900837"
-    },
-    {
-      "rcept_no": "20261211900777",
-      "corp_name": "이녹스첨단소재",
-      "stock_code": "272290",
-      "report_nm": "타법인주식및출자증권취득결정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "이녹스첨단소재",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900777"
     }
   ]
 }
