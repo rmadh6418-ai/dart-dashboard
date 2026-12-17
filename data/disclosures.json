@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 17:31:21",
+  "updated_at": "2026-12-17 18:01:11",
   "total_count": 500,
   "disclosures": [
     {
@@ -37,6 +37,30 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
+    },
+    {
+      "rcept_no": "20261217800854",
+      "corp_name": "HD현대마린솔루션",
+      "stock_code": "443060",
+      "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "HD현대마린솔루션",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800854"
+    },
+    {
+      "rcept_no": "20261217800822",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "현대건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800822"
     },
     {
       "rcept_no": "20261217800724",
@@ -241,6 +265,30 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800181"
+    },
+    {
+      "rcept_no": "20261217000592",
+      "corp_name": "SK",
+      "stock_code": "034730",
+      "report_nm": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "rcept_dt": "20261217",
+      "flr_nm": "SK",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000592"
+    },
+    {
+      "rcept_no": "20261217000591",
+      "corp_name": "네오위즈",
+      "stock_code": "095660",
+      "report_nm": "[첨부정정]주요사항보고서(회사합병결정)",
+      "rcept_dt": "20261217",
+      "flr_nm": "네오위즈",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "게임·소프트웨어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000591"
     },
     {
       "rcept_no": "20261217000584",
@@ -2865,7 +2913,7 @@
       "report_nm": "주요사항보고서(회사합병결정)",
       "rcept_dt": "20261216",
       "flr_nm": "네오위즈",
-      "rm": "",
+      "rm": "정",
       "market": "KOSDAQ 150",
       "sector": "게임·소프트웨어",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000303"
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000207"
-    },
-    {
-      "rcept_no": "20261214000190",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261214",
-      "flr_nm": "오정강",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000190"
-    },
-    {
-      "rcept_no": "20261214000187",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261214",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000187"
-    },
-    {
-      "rcept_no": "20261214000185",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261214",
-      "flr_nm": "와이어트그룹",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000185"
-    },
-    {
-      "rcept_no": "20261214000178",
-      "corp_name": "엔켐",
-      "stock_code": "348370",
-      "report_nm": "[기재정정]주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261214",
-      "flr_nm": "와이어트그룹",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000178"
     }
   ]
 }
