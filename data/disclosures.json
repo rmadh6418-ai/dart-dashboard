@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-17 13:31:09",
+  "updated_at": "2026-12-17 14:01:14",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261217900259",
+      "corp_name": "지투지바이오",
+      "stock_code": "456160",
+      "report_nm": "투자판단관련주요경영사항              (장기지속형 치매치료제(donepezil)GB5001의 유럽 라이선스 계약체결)",
+      "rcept_dt": "20261217",
+      "flr_nm": "지투지바이오",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900259"
+    },
     {
       "rcept_no": "20261217900104",
       "corp_name": "HK이노엔",
@@ -15,6 +27,42 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
     },
     {
+      "rcept_no": "20261217800279",
+      "corp_name": "코스맥스",
+      "stock_code": "192820",
+      "report_nm": "[기재정정]타인에대한채무보증결정              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "코스맥스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "화장품·의류",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800279"
+    },
+    {
+      "rcept_no": "20261217800276",
+      "corp_name": "농심",
+      "stock_code": "004370",
+      "report_nm": "주식소각결정              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "농심",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "음식료·유통",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800276"
+    },
+    {
+      "rcept_no": "20261217800255",
+      "corp_name": "GS건설",
+      "stock_code": "006360",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "GS건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800255"
+    },
+    {
       "rcept_no": "20261217800181",
       "corp_name": "카카오뱅크",
       "stock_code": "323410",
@@ -25,6 +73,90 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800181"
+    },
+    {
+      "rcept_no": "20261217000278",
+      "corp_name": "대신증권",
+      "stock_code": "003540",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261217",
+      "flr_nm": "대신증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000278"
+    },
+    {
+      "rcept_no": "20261217000277",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261217",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000277"
+    },
+    {
+      "rcept_no": "20261217000276",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261217",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000276"
+    },
+    {
+      "rcept_no": "20261217000272",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261217",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000272"
+    },
+    {
+      "rcept_no": "20261217000271",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261217",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000271"
+    },
+    {
+      "rcept_no": "20261217000266",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261217",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000266"
+    },
+    {
+      "rcept_no": "20261217000260",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261217",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000260"
     },
     {
       "rcept_no": "20261217000192",
@@ -5869,138 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800827"
-    },
-    {
-      "rcept_no": "20261211800789",
-      "corp_name": "신한지주",
-      "stock_code": "055550",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "신한지주",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800789"
-    },
-    {
-      "rcept_no": "20261211800787",
-      "corp_name": "HD현대",
-      "stock_code": "267250",
-      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "HD현대",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800787"
-    },
-    {
-      "rcept_no": "20261211800784",
-      "corp_name": "한화솔루션",
-      "stock_code": "009830",
-      "report_nm": "영업양수결정(자율공시)(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "한화솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800784"
-    },
-    {
-      "rcept_no": "20261211800780",
-      "corp_name": "한화솔루션",
-      "stock_code": "009830",
-      "report_nm": "영업양도결정(자율공시)(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "한화솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800780"
-    },
-    {
-      "rcept_no": "20261211800774",
-      "corp_name": "HD한국조선해양",
-      "stock_code": "009540",
-      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "HD한국조선해양",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800774"
-    },
-    {
-      "rcept_no": "20261211800764",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "최대주주등소유주식변동신고서              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "미래에셋증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800764"
-    },
-    {
-      "rcept_no": "20261211800736",
-      "corp_name": "SK가스",
-      "stock_code": "018670",
-      "report_nm": "최대주주등소유주식변동신고서              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "SK가스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800736"
-    },
-    {
-      "rcept_no": "20261211800701",
-      "corp_name": "한화솔루션",
-      "stock_code": "009830",
-      "report_nm": "영업양수결정(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "한화솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800701"
-    },
-    {
-      "rcept_no": "20261211800698",
-      "corp_name": "한화솔루션",
-      "stock_code": "009830",
-      "report_nm": "영업양도결정(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "한화솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800698"
-    },
-    {
-      "rcept_no": "20261211800691",
-      "corp_name": "코스맥스",
-      "stock_code": "192820",
-      "report_nm": "기업설명회(IR)개최(안내공시)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "코스맥스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "화장품·의류",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800691"
-    },
-    {
-      "rcept_no": "20261211800684",
-      "corp_name": "솔루스첨단소재",
-      "stock_code": "336370",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "솔루스첨단소재",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800684"
     }
   ]
 }
