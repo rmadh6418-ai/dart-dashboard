@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:01:14",
+  "updated_at": "2026-12-17 14:31:19",
   "total_count": 500,
   "disclosures": [
     {
@@ -25,6 +25,30 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
+    },
+    {
+      "rcept_no": "20261217800333",
+      "corp_name": "한국항공우주",
+      "stock_code": "047810",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "한국항공우주",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800333"
+    },
+    {
+      "rcept_no": "20261217800315",
+      "corp_name": "HD현대중공업",
+      "stock_code": "329180",
+      "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "HD현대중공업",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315"
     },
     {
       "rcept_no": "20261217800279",
@@ -73,6 +97,18 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800181"
+    },
+    {
+      "rcept_no": "20261217000292",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261217",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000292"
     },
     {
       "rcept_no": "20261217000278",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800907"
-    },
-    {
-      "rcept_no": "20261211800885",
-      "corp_name": "종근당",
-      "stock_code": "185750",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "종근당",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800885"
-    },
-    {
-      "rcept_no": "20261211800870",
-      "corp_name": "신한지주",
-      "stock_code": "055550",
-      "report_nm": "기타경영사항(자율공시)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "신한지주",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800870"
-    },
-    {
-      "rcept_no": "20261211800827",
-      "corp_name": "대웅제약",
-      "stock_code": "069620",
-      "report_nm": "풍문또는보도에대한해명(미확정)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "대웅제약",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800827"
     }
   ]
 }
