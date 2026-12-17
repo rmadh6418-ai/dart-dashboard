@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:31:07",
+  "updated_at": "2026-12-17 11:00:57",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,78 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
+    },
+    {
+      "rcept_no": "20261217800181",
+      "corp_name": "카카오뱅크",
+      "stock_code": "323410",
+      "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)              ",
+      "rcept_dt": "20261217",
+      "flr_nm": "카카오뱅크",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800181"
+    },
+    {
+      "rcept_no": "20261217000180",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261217",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000180"
+    },
+    {
+      "rcept_no": "20261217000177",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261217",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000177"
+    },
+    {
+      "rcept_no": "20261217000175",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261217",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000175"
+    },
+    {
+      "rcept_no": "20261217000167",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261217",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000167"
+    },
+    {
+      "rcept_no": "20261217000163",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261217",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000163"
     },
     {
       "rcept_no": "20261217000129",
@@ -5929,78 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800660"
-    },
-    {
-      "rcept_no": "20261211800563",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "미래에셋증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800563"
-    },
-    {
-      "rcept_no": "20261211800504",
-      "corp_name": "한국금융지주",
-      "stock_code": "071050",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "한국금융지주",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800504"
-    },
-    {
-      "rcept_no": "20261211800473",
-      "corp_name": "한국금융지주",
-      "stock_code": "071050",
-      "report_nm": "기타경영사항(자율공시)              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "한국금융지주",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800473"
-    },
-    {
-      "rcept_no": "20261211800456",
-      "corp_name": "현대글로비스",
-      "stock_code": "086280",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "현대글로비스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800456"
-    },
-    {
-      "rcept_no": "20261211800447",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "대신증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800447"
-    },
-    {
-      "rcept_no": "20261211800438",
-      "corp_name": "LG디스플레이",
-      "stock_code": "034220",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261211",
-      "flr_nm": "LG디스플레이",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800438"
     }
   ]
 }
