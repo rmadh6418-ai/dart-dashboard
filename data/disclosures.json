@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:33:50",
+  "updated_at": "2026-12-18 18:01:00",
   "total_count": 500,
   "disclosures": [
     {
@@ -85,6 +85,18 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900178"
+    },
+    {
+      "rcept_no": "20261218800944",
+      "corp_name": "LS",
+      "stock_code": "006260",
+      "report_nm": "풍문또는보도에대한해명(미확정)(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261218",
+      "flr_nm": "LS",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "원전·전력인프라",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800944"
     },
     {
       "rcept_no": "20261218800916",
@@ -313,6 +325,18 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800002"
+    },
+    {
+      "rcept_no": "20261218000489",
+      "corp_name": "우리금융지주",
+      "stock_code": "316140",
+      "report_nm": "주요사항보고서(상각형조건부자본증권발행결정)",
+      "rcept_dt": "20261218",
+      "flr_nm": "우리금융지주",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000489"
     },
     {
       "rcept_no": "20261218000460",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "화학·에너지",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000211"
-    },
-    {
-      "rcept_no": "20261215000202",
-      "corp_name": "SK가스",
-      "stock_code": "018670",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK가스",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000202"
-    },
-    {
-      "rcept_no": "20261215000199",
-      "corp_name": "SK가스",
-      "stock_code": "018670",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK가스",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "화학·에너지",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000199"
     }
   ]
 }
