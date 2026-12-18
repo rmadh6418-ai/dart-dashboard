@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-18 11:03:24",
+  "updated_at": "2026-12-18 11:31:06",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261218900263",
+      "corp_name": "엠게임",
+      "stock_code": "058630",
+      "report_nm": "주식소각결정              ",
+      "rcept_dt": "20261218",
+      "flr_nm": "엠게임",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "게임·소프트웨어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900263"
+    },
     {
       "rcept_no": "20261218900189",
       "corp_name": "에스티팜",
@@ -25,6 +37,18 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900178"
+    },
+    {
+      "rcept_no": "20261218800254",
+      "corp_name": "대우건설",
+      "stock_code": "047040",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261218",
+      "flr_nm": "대우건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800254"
     },
     {
       "rcept_no": "20261218800151",
@@ -61,6 +85,18 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800002"
+    },
+    {
+      "rcept_no": "20261218000092",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261218",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000092"
     },
     {
       "rcept_no": "20261218000087",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000385"
-    },
-    {
-      "rcept_no": "20261214000383",
-      "corp_name": "삼현",
-      "stock_code": "437730",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261214",
-      "flr_nm": "이재국",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000383"
-    },
-    {
-      "rcept_no": "20261214000380",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261214",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000380"
-    },
-    {
-      "rcept_no": "20261214000374",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261214",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000374"
     }
   ]
 }
