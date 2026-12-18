@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-18 00:52:30",
+  "updated_at": "2026-12-18 09:01:20",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261218800002",
+      "corp_name": "포스코인터내셔널",
+      "stock_code": "047050",
+      "report_nm": "타인에대한채무보증결정              ",
+      "rcept_dt": "20261218",
+      "flr_nm": "포스코인터내셔널",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800002"
+    },
     {
       "rcept_no": "20261217900363",
       "corp_name": "디어유",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000209"
-    },
-    {
-      "rcept_no": "20261214000207",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261214",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000207"
     }
   ]
 }
