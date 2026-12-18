@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 09:01:20",
+  "updated_at": "2026-12-18 09:30:58",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,30 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800002"
+    },
+    {
+      "rcept_no": "20261218000031",
+      "corp_name": "와이지엔터테인먼트",
+      "stock_code": "122870",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261218",
+      "flr_nm": "양현석",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "엔터·미디어",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000031"
+    },
+    {
+      "rcept_no": "20261218000022",
+      "corp_name": "현대모비스",
+      "stock_code": "012330",
+      "report_nm": "[기재정정]주요사항보고서(회사분할결정)",
+      "rcept_dt": "20261218",
+      "flr_nm": "현대모비스",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022"
     },
     {
       "rcept_no": "20261217900363",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000230"
-    },
-    {
-      "rcept_no": "20261214000229",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "일괄신고서(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261214",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000229"
-    },
-    {
-      "rcept_no": "20261214000209",
-      "corp_name": "NH투자증권",
-      "stock_code": "005940",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261214",
-      "flr_nm": "NH투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000209"
     }
   ]
 }
