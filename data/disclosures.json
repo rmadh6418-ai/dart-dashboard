@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-18 10:53:55",
+  "updated_at": "2026-12-18 11:03:24",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261218900189",
+      "corp_name": "에스티팜",
+      "stock_code": "237690",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261218",
+      "flr_nm": "에스티팜",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900189"
+    },
+    {
+      "rcept_no": "20261218900178",
+      "corp_name": "에스티팜",
+      "stock_code": "237690",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261218",
+      "flr_nm": "에스티팜",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900178"
+    },
     {
       "rcept_no": "20261218800151",
       "corp_name": "DL이앤씨",
@@ -37,6 +61,18 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800002"
+    },
+    {
+      "rcept_no": "20261218000087",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261218",
+      "flr_nm": "이형석",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000087"
     },
     {
       "rcept_no": "20261218000075",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000374"
-    },
-    {
-      "rcept_no": "20261214000373",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "일괄신고추가서류(기타파생결합사채)",
-      "rcept_dt": "20261214",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000373"
-    },
-    {
-      "rcept_no": "20261214000364",
-      "corp_name": "에코프로에이치엔",
-      "stock_code": "383310",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261214",
-      "flr_nm": "에코프로",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000364"
-    },
-    {
-      "rcept_no": "20261214000361",
-      "corp_name": "한국금융지주",
-      "stock_code": "071050",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261214",
-      "flr_nm": "한국금융지주",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000361"
     }
   ]
 }
