@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:33:04",
+  "updated_at": "2026-12-21 14:01:02",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,18 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900202"
+    },
+    {
+      "rcept_no": "20261221800276",
+      "corp_name": "현대글로비스",
+      "stock_code": "086280",
+      "report_nm": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+      "rcept_dt": "20261221",
+      "flr_nm": "현대글로비스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800276"
     },
     {
       "rcept_no": "20261221800241",
@@ -73,6 +85,78 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800002"
+    },
+    {
+      "rcept_no": "20261221000103",
+      "corp_name": "테크윙",
+      "stock_code": "089030",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261221",
+      "flr_nm": "나윤성",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000103"
+    },
+    {
+      "rcept_no": "20261221000102",
+      "corp_name": "LG디스플레이",
+      "stock_code": "034220",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261221",
+      "flr_nm": "유준석",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000102"
+    },
+    {
+      "rcept_no": "20261221000098",
+      "corp_name": "HL만도",
+      "stock_code": "204320",
+      "report_nm": "특수관계인과의내부거래",
+      "rcept_dt": "20261221",
+      "flr_nm": "HL만도",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000098"
+    },
+    {
+      "rcept_no": "20261221000095",
+      "corp_name": "테크윙",
+      "stock_code": "089030",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261221",
+      "flr_nm": "나윤성",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000095"
+    },
+    {
+      "rcept_no": "20261221000094",
+      "corp_name": "HL만도",
+      "stock_code": "204320",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "rcept_dt": "20261221",
+      "flr_nm": "HL만도",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000094"
+    },
+    {
+      "rcept_no": "20261221000086",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261221",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000086"
     },
     {
       "rcept_no": "20261221000084",
@@ -5917,90 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000432"
-    },
-    {
-      "rcept_no": "20261215000431",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "특수관계인과의내부거래",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000431"
-    },
-    {
-      "rcept_no": "20261215000429",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "특수관계인과의내부거래",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000429"
-    },
-    {
-      "rcept_no": "20261215000427",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "특수관계인과의내부거래",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000427"
-    },
-    {
-      "rcept_no": "20261215000424",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "특수관계인과의내부거래",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000424"
-    },
-    {
-      "rcept_no": "20261215000422",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "특수관계인과의내부거래",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000422"
-    },
-    {
-      "rcept_no": "20261215000419",
-      "corp_name": "두산에너빌리티",
-      "stock_code": "034020",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261215",
-      "flr_nm": "두산",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "원전·전력인프라",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000419"
-    },
-    {
-      "rcept_no": "20261215000417",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "특수관계인과의내부거래",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000417"
     }
   ]
 }
