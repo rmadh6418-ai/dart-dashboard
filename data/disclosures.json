@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-21 11:31:11",
+  "updated_at": "2026-12-21 12:01:03",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261221900202",
+      "corp_name": "에이비엘바이오",
+      "stock_code": "298380",
+      "report_nm": "투자판단관련주요경영사항              (ABL001(Tovecimig) 관련 마일스톤 기술료 수령)",
+      "rcept_dt": "20261221",
+      "flr_nm": "에이비엘바이오",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900202"
+    },
     {
       "rcept_no": "20261221800127",
       "corp_name": "LS",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000373"
-    },
-    {
-      "rcept_no": "20261215000372",
-      "corp_name": "NAVER",
-      "stock_code": "035420",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261215",
-      "flr_nm": "NAVER",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "인터넷·게임·플랫폼",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000372"
     }
   ]
 }
