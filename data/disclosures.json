@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 11:01:33",
+  "updated_at": "2026-12-21 11:31:11",
   "total_count": 500,
   "disclosures": [
     {
@@ -25,6 +25,18 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800002"
+    },
+    {
+      "rcept_no": "20261221000061",
+      "corp_name": "현대모비스",
+      "stock_code": "012330",
+      "report_nm": "자기주식처분결과보고서",
+      "rcept_dt": "20261221",
+      "flr_nm": "현대모비스",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "자동차·운송장비",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000061"
     },
     {
       "rcept_no": "20261221000047",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "인터넷·게임·플랫폼",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000372"
-    },
-    {
-      "rcept_no": "20261215000365",
-      "corp_name": "카카오페이",
-      "stock_code": "377300",
-      "report_nm": "임원ㆍ주요주주특정증권등거래계획보고서",
-      "rcept_dt": "20261215",
-      "flr_nm": "AlipaySingaporeHoldingPte.Ltd.",
-      "rm": "정",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000365"
     }
   ]
 }
