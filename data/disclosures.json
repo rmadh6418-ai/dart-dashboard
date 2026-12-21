@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-21 09:31:10",
+  "updated_at": "2026-12-21 10:03:26",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261221800127",
+      "corp_name": "LS",
+      "stock_code": "006260",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261221",
+      "flr_nm": "LS",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "원전·전력인프라",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800127"
+    },
     {
       "rcept_no": "20261221800002",
       "corp_name": "SK",
@@ -13,6 +25,42 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800002"
+    },
+    {
+      "rcept_no": "20261221000024",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261221",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000024"
+    },
+    {
+      "rcept_no": "20261221000019",
+      "corp_name": "삼성생명",
+      "stock_code": "032830",
+      "report_nm": "특수관계인과의수익증권거래",
+      "rcept_dt": "20261221",
+      "flr_nm": "삼성생명",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "손해보험",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000019"
+    },
+    {
+      "rcept_no": "20261221000017",
+      "corp_name": "삼성생명",
+      "stock_code": "032830",
+      "report_nm": "특수관계인과의보험거래",
+      "rcept_dt": "20261221",
+      "flr_nm": "삼성생명",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "손해보험",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000017"
     },
     {
       "rcept_no": "20261221000005",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000334"
-    },
-    {
-      "rcept_no": "20261215000311",
-      "corp_name": "넥슨게임즈",
-      "stock_code": "225570",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261215",
-      "flr_nm": "넥슨게임즈",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "게임·소프트웨어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000311"
-    },
-    {
-      "rcept_no": "20261215000307",
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261215",
-      "flr_nm": "미래에셋증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000307"
-    },
-    {
-      "rcept_no": "20261215000303",
-      "corp_name": "넥슨게임즈",
-      "stock_code": "225570",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261215",
-      "flr_nm": "넥슨게임즈",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "게임·소프트웨어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000303"
-    },
-    {
-      "rcept_no": "20261215000297",
-      "corp_name": "넥슨게임즈",
-      "stock_code": "225570",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_dt": "20261215",
-      "flr_nm": "넥슨게임즈",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "게임·소프트웨어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000297"
     }
   ]
 }
