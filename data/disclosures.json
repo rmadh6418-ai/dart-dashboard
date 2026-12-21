@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 14:01:02",
+  "updated_at": "2026-12-21 14:31:12",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,42 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900202"
+    },
+    {
+      "rcept_no": "20261221800328",
+      "corp_name": "HD현대",
+      "stock_code": "267250",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261221",
+      "flr_nm": "HD현대",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800328"
+    },
+    {
+      "rcept_no": "20261221800316",
+      "corp_name": "HD한국조선해양",
+      "stock_code": "009540",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261221",
+      "flr_nm": "HD한국조선해양",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800316"
+    },
+    {
+      "rcept_no": "20261221800290",
+      "corp_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261221",
+      "flr_nm": "한화에어로스페이스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800290"
     },
     {
       "rcept_no": "20261221800276",
@@ -85,6 +121,18 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800002"
+    },
+    {
+      "rcept_no": "20261221000126",
+      "corp_name": "현대로템",
+      "stock_code": "064350",
+      "report_nm": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+      "rcept_dt": "20261221",
+      "flr_nm": "현대로템",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000126"
     },
     {
       "rcept_no": "20261221000103",
@@ -5953,54 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000446"
-    },
-    {
-      "rcept_no": "20261215000441",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261215",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000441"
-    },
-    {
-      "rcept_no": "20261215000434",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "특수관계인과의내부거래",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000434"
-    },
-    {
-      "rcept_no": "20261215000433",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261215",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000433"
-    },
-    {
-      "rcept_no": "20261215000432",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "주요사항보고서(자기주식처분결정)",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000432"
     }
   ]
 }
