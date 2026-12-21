@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 14:31:12",
+  "updated_at": "2026-12-21 15:03:35",
   "total_count": 500,
   "disclosures": [
     {
@@ -121,6 +121,54 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800002"
+    },
+    {
+      "rcept_no": "20261221000164",
+      "corp_name": "엘앤에프",
+      "stock_code": "066970",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261221",
+      "flr_nm": "새로닉스",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000164"
+    },
+    {
+      "rcept_no": "20261221000163",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261221",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000163"
+    },
+    {
+      "rcept_no": "20261221000162",
+      "corp_name": "하나금융지주",
+      "stock_code": "086790",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261221",
+      "flr_nm": "강재신",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000162"
+    },
+    {
+      "rcept_no": "20261221000141",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261221",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000141"
     },
     {
       "rcept_no": "20261221000126",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000484"
-    },
-    {
-      "rcept_no": "20261215000482",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "[기재정정]사업보고서 (2025.12)",
-      "rcept_dt": "20261215",
-      "flr_nm": "키움증권",
-      "rm": "연",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000482"
-    },
-    {
-      "rcept_no": "20261215000452",
-      "corp_name": "올릭스",
-      "stock_code": "226950",
-      "report_nm": "주요사항보고서(유상증자결정)",
-      "rcept_dt": "20261215",
-      "flr_nm": "올릭스",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000452"
-    },
-    {
-      "rcept_no": "20261215000451",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261215",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000451"
-    },
-    {
-      "rcept_no": "20261215000446",
-      "corp_name": "올릭스",
-      "stock_code": "226950",
-      "report_nm": "주요사항보고서(유상증자결정)",
-      "rcept_dt": "20261215",
-      "flr_nm": "올릭스",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000446"
     }
   ]
 }
