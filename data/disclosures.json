@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 17:01:16",
+  "updated_at": "2026-12-21 17:15:24",
   "total_count": 500,
   "disclosures": [
     {
@@ -253,6 +253,78 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800002"
+    },
+    {
+      "rcept_no": "20261221000344",
+      "corp_name": "SK증권",
+      "stock_code": "001510",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261221",
+      "flr_nm": "SK증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000344"
+    },
+    {
+      "rcept_no": "20261221000343",
+      "corp_name": "대신증권",
+      "stock_code": "003540",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261221",
+      "flr_nm": "대신증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000343"
+    },
+    {
+      "rcept_no": "20261221000338",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "특수관계인에대한부동산임대",
+      "rcept_dt": "20261221",
+      "flr_nm": "현대건설",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000338"
+    },
+    {
+      "rcept_no": "20261221000336",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "report_nm": "자기주식취득결과보고서",
+      "rcept_dt": "20261221",
+      "flr_nm": "SK하이닉스",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336"
+    },
+    {
+      "rcept_no": "20261221000335",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "특수관계인으로부터부동산임차",
+      "rcept_dt": "20261221",
+      "flr_nm": "현대건설",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000335"
+    },
+    {
+      "rcept_no": "20261221000332",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "특수관계인에대한출자",
+      "rcept_dt": "20261221",
+      "flr_nm": "현대건설",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000332"
     },
     {
       "rcept_no": "20261221000322",
@@ -5929,78 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801411"
-    },
-    {
-      "rcept_no": "20261215801407",
-      "corp_name": "솔루스첨단소재",
-      "stock_code": "336370",
-      "report_nm": "투자판단관련주요경영사항              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "솔루스첨단소재",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801407"
-    },
-    {
-      "rcept_no": "20261215801321",
-      "corp_name": "우리금융지주",
-      "stock_code": "316140",
-      "report_nm": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
-      "rcept_dt": "20261215",
-      "flr_nm": "우리금융지주",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801321"
-    },
-    {
-      "rcept_no": "20261215801298",
-      "corp_name": "우리금융지주",
-      "stock_code": "316140",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "우리금융지주",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801298"
-    },
-    {
-      "rcept_no": "20261215801244",
-      "corp_name": "현대해상",
-      "stock_code": "001450",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "현대해상",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "손해보험",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801244"
-    },
-    {
-      "rcept_no": "20261215801239",
-      "corp_name": "대웅제약",
-      "stock_code": "069620",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "대웅제약",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801239"
-    },
-    {
-      "rcept_no": "20261215801205",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK하이닉스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205"
     }
   ]
 }
