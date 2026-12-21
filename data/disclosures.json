@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 12:30:55",
+  "updated_at": "2026-12-21 13:00:55",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,18 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900202"
+    },
+    {
+      "rcept_no": "20261221800234",
+      "corp_name": "GS건설",
+      "stock_code": "006360",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261221",
+      "flr_nm": "GS건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800234"
     },
     {
       "rcept_no": "20261221800127",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "인터넷·게임·플랫폼",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000377"
-    },
-    {
-      "rcept_no": "20261215000373",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "일괄신고추가서류(기타파생결합사채)",
-      "rcept_dt": "20261215",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000373"
     }
   ]
 }
