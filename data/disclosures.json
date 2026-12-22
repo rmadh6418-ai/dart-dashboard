@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-22 02:57:03",
+  "updated_at": "2026-12-22 09:01:25",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261222800003",
+      "corp_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261222",
+      "flr_nm": "한화에어로스페이스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800003"
+    },
+    {
+      "rcept_no": "20261222800002",
+      "corp_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261222",
+      "flr_nm": "한화에어로스페이스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002"
+    },
+    {
+      "rcept_no": "20261216100123",
+      "corp_name": "JB금융지주",
+      "stock_code": "175330",
+      "report_nm": "효력발생안내( 2026.12.14. 제출 일괄신고서 )",
+      "rcept_dt": "20261222",
+      "flr_nm": "금융감독원",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216100123"
+    },
     {
       "rcept_no": "20261221900525",
       "corp_name": "오스코텍",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801767"
-    },
-    {
-      "rcept_no": "20261215801716",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "[기재정정]주식소각결정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801716"
-    },
-    {
-      "rcept_no": "20261215801680",
-      "corp_name": "한화에어로스페이스",
-      "stock_code": "012450",
-      "report_nm": "기타경영사항(자율공시)              (배당기준일 안내)",
-      "rcept_dt": "20261215",
-      "flr_nm": "한화에어로스페이스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "방위산업·우주항공",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801680"
-    },
-    {
-      "rcept_no": "20261215801677",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "기업가치제고계획예고(안내공시)              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "SK",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801677"
     }
   ]
 }
