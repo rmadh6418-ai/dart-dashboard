@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 18:31:13",
+  "updated_at": "2026-12-22 19:01:00",
   "total_count": 500,
   "disclosures": [
     {
@@ -301,6 +301,18 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002"
+    },
+    {
+      "rcept_no": "20261222700946",
+      "corp_name": "SK이노베이션",
+      "stock_code": "096770",
+      "report_nm": "사채권자집회소집              ",
+      "rcept_dt": "20261222",
+      "flr_nm": "SK이노베이션",
+      "rm": "채",
+      "market": "KOSPI 200",
+      "sector": "화학·에너지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222700946"
     },
     {
       "rcept_no": "20261222000634",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000412"
-    },
-    {
-      "rcept_no": "20261216000411",
-      "corp_name": "롯데손해보험",
-      "stock_code": "000400",
-      "report_nm": "주주총회소집공고",
-      "rcept_dt": "20261216",
-      "flr_nm": "롯데손해보험",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "손해보험",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000411"
     }
   ]
 }
