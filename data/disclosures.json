@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-22 10:31:09",
+  "updated_at": "2026-12-22 11:01:13",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261222800143",
+      "corp_name": "대한전선",
+      "stock_code": "001440",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261222",
+      "flr_nm": "대한전선",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "원전·전력인프라",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800143"
+    },
     {
       "rcept_no": "20261222800003",
       "corp_name": "한화에어로스페이스",
@@ -5989,18 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900058"
-    },
-    {
-      "rcept_no": "20261215801767",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "[첨부정정]기업지배구조보고서공시(연차보고서)              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "키움증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801767"
     }
   ]
 }
