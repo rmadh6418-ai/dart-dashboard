@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-22 13:31:12",
+  "updated_at": "2026-12-22 14:01:18",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261222900266",
+      "corp_name": "원텍",
+      "stock_code": "336570",
+      "report_nm": "전환가액의조정              ",
+      "rcept_dt": "20261222",
+      "flr_nm": "원텍",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "미용의료·화장품",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900266"
+    },
     {
       "rcept_no": "20261222800143",
       "corp_name": "대한전선",
@@ -37,6 +49,42 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002"
+    },
+    {
+      "rcept_no": "20261222000231",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261222",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000231"
+    },
+    {
+      "rcept_no": "20261222000228",
+      "corp_name": "POSCO홀딩스",
+      "stock_code": "005490",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261222",
+      "flr_nm": "변상칠",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000228"
+    },
+    {
+      "rcept_no": "20261222000224",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261222",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000224"
     },
     {
       "rcept_no": "20261222000179",
@@ -5953,54 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "게임·소프트웨어",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900527"
-    },
-    {
-      "rcept_no": "20261215900480",
-      "corp_name": "디어유",
-      "stock_code": "376300",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "디어유",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900480"
-    },
-    {
-      "rcept_no": "20261215900472",
-      "corp_name": "디케이락",
-      "stock_code": "105740",
-      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "디케이락",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "피팅·배관기자재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900472"
-    },
-    {
-      "rcept_no": "20261215900469",
-      "corp_name": "디케이락",
-      "stock_code": "105740",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "디케이락",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "피팅·배관기자재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900469"
-    },
-    {
-      "rcept_no": "20261215900359",
-      "corp_name": "이오테크닉스",
-      "stock_code": "039030",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "이오테크닉스",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900359"
     }
   ]
 }
