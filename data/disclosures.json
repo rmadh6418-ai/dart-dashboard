@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 11:01:13",
+  "updated_at": "2026-12-22 11:31:05",
   "total_count": 500,
   "disclosures": [
     {
@@ -37,6 +37,78 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002"
+    },
+    {
+      "rcept_no": "20261222000145",
+      "corp_name": "한화투자증권",
+      "stock_code": "003530",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261222",
+      "flr_nm": "한화투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000145"
+    },
+    {
+      "rcept_no": "20261222000144",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261222",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000144"
+    },
+    {
+      "rcept_no": "20261222000142",
+      "corp_name": "한화투자증권",
+      "stock_code": "003530",
+      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261222",
+      "flr_nm": "한화투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000142"
+    },
+    {
+      "rcept_no": "20261222000141",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "일괄신고추가서류(기타파생결합사채)",
+      "rcept_dt": "20261222",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000141"
+    },
+    {
+      "rcept_no": "20261222000140",
+      "corp_name": "한화투자증권",
+      "stock_code": "003530",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261222",
+      "flr_nm": "한화투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000140"
+    },
+    {
+      "rcept_no": "20261222000137",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261222",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000137"
     },
     {
       "rcept_no": "20261216100123",
@@ -5929,78 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "미용의료·화장품",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900203"
-    },
-    {
-      "rcept_no": "20261215900183",
-      "corp_name": "씨엠티엑스",
-      "stock_code": "388210",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "씨엠티엑스",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900183"
-    },
-    {
-      "rcept_no": "20261215900165",
-      "corp_name": "아이패밀리에스씨",
-      "stock_code": "114840",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "아이패밀리에스씨",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "미용의료·화장품",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900165"
-    },
-    {
-      "rcept_no": "20261215900146",
-      "corp_name": "에스피지",
-      "stock_code": "058610",
-      "report_nm": "현금ㆍ현물배당결정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "에스피지",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900146"
-    },
-    {
-      "rcept_no": "20261215900140",
-      "corp_name": "에스피지",
-      "stock_code": "058610",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "에스피지",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900140"
-    },
-    {
-      "rcept_no": "20261215900089",
-      "corp_name": "HK이노엔",
-      "stock_code": "195940",
-      "report_nm": "투자판단관련주요경영사항              (케이캡(tegoprazan) 일본 공동개발 및 기술수출 계약 체결)",
-      "rcept_dt": "20261215",
-      "flr_nm": "HK이노엔",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900089"
-    },
-    {
-      "rcept_no": "20261215900058",
-      "corp_name": "ISC",
-      "stock_code": "095340",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "ISC",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900058"
     }
   ]
 }
