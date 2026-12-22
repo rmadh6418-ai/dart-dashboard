@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 15:03:30",
+  "updated_at": "2026-12-22 15:30:50",
   "total_count": 500,
   "disclosures": [
     {
@@ -61,6 +61,78 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002"
+    },
+    {
+      "rcept_no": "20261222000413",
+      "corp_name": "한화투자증권",
+      "stock_code": "003530",
+      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261222",
+      "flr_nm": "한화투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000413"
+    },
+    {
+      "rcept_no": "20261222000411",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261222",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000411"
+    },
+    {
+      "rcept_no": "20261222000408",
+      "corp_name": "한화투자증권",
+      "stock_code": "003530",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261222",
+      "flr_nm": "한화투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000408"
+    },
+    {
+      "rcept_no": "20261222000406",
+      "corp_name": "대신증권",
+      "stock_code": "003540",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261222",
+      "flr_nm": "대신증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000406"
+    },
+    {
+      "rcept_no": "20261222000403",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "report_nm": "특수관계인과의내부거래",
+      "rcept_dt": "20261222",
+      "flr_nm": "SK하이닉스",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403"
+    },
+    {
+      "rcept_no": "20261222000383",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261222",
+      "flr_nm": "현대차증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000383"
     },
     {
       "rcept_no": "20261222000349",
@@ -5929,78 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "철강·금속",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000019"
-    },
-    {
-      "rcept_no": "20261216000002",
-      "corp_name": "카카오페이",
-      "stock_code": "377300",
-      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등거래계획보고서",
-      "rcept_dt": "20261216",
-      "flr_nm": "AlipaySingaporeHoldingPte.Ltd.",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000002"
-    },
-    {
-      "rcept_no": "20261216000001",
-      "corp_name": "고려아연",
-      "stock_code": "010130",
-      "report_nm": "[기재정정]주요사항보고서(소송등의제기)",
-      "rcept_dt": "20261216",
-      "flr_nm": "고려아연",
-      "rm": "정",
-      "market": "KOSPI 200",
-      "sector": "철강·금속",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000001"
-    },
-    {
-      "rcept_no": "20261215901556",
-      "corp_name": "뉴로메카",
-      "stock_code": "348340",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "뉴로메카",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901556"
-    },
-    {
-      "rcept_no": "20261215901535",
-      "corp_name": "스튜디오드래곤",
-      "stock_code": "253450",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "스튜디오드래곤",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901535"
-    },
-    {
-      "rcept_no": "20261215901432",
-      "corp_name": "뉴로메카",
-      "stock_code": "348340",
-      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "뉴로메카",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901432"
-    },
-    {
-      "rcept_no": "20261215901322",
-      "corp_name": "휴림로봇",
-      "stock_code": "090710",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261215",
-      "flr_nm": "휴림로봇",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901322"
     }
   ]
 }
