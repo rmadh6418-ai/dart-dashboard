@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-23 09:31:19",
+  "updated_at": "2026-12-23 10:00:58",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261223800121",
+      "corp_name": "포스코인터내셔널",
+      "stock_code": "047050",
+      "report_nm": "기업설명회(IR)개최(안내공시)              ",
+      "rcept_dt": "20261223",
+      "flr_nm": "포스코인터내셔널",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800121"
+    },
+    {
+      "rcept_no": "20261223800117",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "report_nm": "회사분할결정(종속회사의주요경영사항)              ",
+      "rcept_dt": "20261223",
+      "flr_nm": "카카오",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "인터넷·게임·플랫폼",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117"
+    },
     {
       "rcept_no": "20261223800003",
       "corp_name": "삼성바이오로직스",
@@ -5977,30 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000442"
-    },
-    {
-      "rcept_no": "20261216000441",
-      "corp_name": "DB하이텍",
-      "stock_code": "000990",
-      "report_nm": "[기재정정]특수관계인으로부터부동산매수",
-      "rcept_dt": "20261216",
-      "flr_nm": "DB하이텍",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000441"
-    },
-    {
-      "rcept_no": "20261216000418",
-      "corp_name": "롯데손해보험",
-      "stock_code": "000400",
-      "report_nm": "의결권대리행사권유참고서류",
-      "rcept_dt": "20261216",
-      "flr_nm": "롯데손해보험",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "손해보험",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000418"
     }
   ]
 }
