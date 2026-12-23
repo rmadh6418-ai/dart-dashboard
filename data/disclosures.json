@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-22 20:31:13",
+  "updated_at": "2026-12-23 09:01:23",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261223800003",
+      "corp_name": "삼성바이오로직스",
+      "stock_code": "207940",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261223",
+      "flr_nm": "삼성바이오로직스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800003"
+    },
     {
       "rcept_no": "20261222900943",
       "corp_name": "에코프로비엠",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "손해보험",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000418"
-    },
-    {
-      "rcept_no": "20261216000412",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261216",
-      "flr_nm": "키움증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000412"
     }
   ]
 }
