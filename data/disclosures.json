@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:31:12",
+  "updated_at": "2026-12-23 12:01:03",
   "total_count": 500,
   "disclosures": [
     {
@@ -39,6 +39,30 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800003"
     },
     {
+      "rcept_no": "20261223000163",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261223",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000163"
+    },
+    {
+      "rcept_no": "20261223000162",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261223",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000162"
+    },
+    {
       "rcept_no": "20261223000147",
       "corp_name": "하이젠알앤엠",
       "stock_code": "160190",
@@ -49,6 +73,18 @@
       "market": "KOSDAQ 150",
       "sector": "로봇·자동화",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000147"
+    },
+    {
+      "rcept_no": "20261223000127",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "일괄신고서(기타파생결합사채)",
+      "rcept_dt": "20261223",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000127"
     },
     {
       "rcept_no": "20261222900943",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "손해보험",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800132"
-    },
-    {
-      "rcept_no": "20261216800090",
-      "corp_name": "동국제강",
-      "stock_code": "460860",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "동국제강",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "철강·금속",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800090"
-    },
-    {
-      "rcept_no": "20261216800082",
-      "corp_name": "한화오션",
-      "stock_code": "042660",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "한화오션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800082"
-    },
-    {
-      "rcept_no": "20261216000451",
-      "corp_name": "파크시스템스",
-      "stock_code": "140860",
-      "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
-      "rcept_dt": "20261216",
-      "flr_nm": "파크시스템스",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000451"
     }
   ]
 }
