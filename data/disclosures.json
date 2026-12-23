@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:00:58",
+  "updated_at": "2026-12-23 11:31:12",
   "total_count": 500,
   "disclosures": [
     {
@@ -37,6 +37,18 @@
       "market": "KOSPI 200",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800003"
+    },
+    {
+      "rcept_no": "20261223000147",
+      "corp_name": "하이젠알앤엠",
+      "stock_code": "160190",
+      "report_nm": "자기주식처분결과보고서",
+      "rcept_dt": "20261223",
+      "flr_nm": "하이젠알앤엠",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "로봇·자동화",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000147"
     },
     {
       "rcept_no": "20261222900943",
@@ -5989,18 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000451"
-    },
-    {
-      "rcept_no": "20261216000442",
-      "corp_name": "고영",
-      "stock_code": "098460",
-      "report_nm": "주식등의대량보유상황보고서(약식)",
-      "rcept_dt": "20261216",
-      "flr_nm": "J.P.MORGANSECURITIESPLC",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "반도체 소부장",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000442"
     }
   ]
 }
