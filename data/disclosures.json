@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 18:01:19",
+  "updated_at": "2026-12-23 18:33:36",
   "total_count": 500,
   "disclosures": [
     {
@@ -73,6 +73,18 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264"
+    },
+    {
+      "rcept_no": "20261223800897",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261223",
+      "flr_nm": "현대건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800897"
     },
     {
       "rcept_no": "20261223800872",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801843"
-    },
-    {
-      "rcept_no": "20261216801835",
-      "corp_name": "삼성생명",
-      "stock_code": "032830",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "삼성생명",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "손해보험",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801835"
     }
   ]
 }
