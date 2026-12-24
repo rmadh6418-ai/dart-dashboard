@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 10:33:47",
+  "updated_at": "2026-12-24 11:00:59",
   "total_count": 500,
   "disclosures": [
     {
@@ -97,6 +97,18 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001"
+    },
+    {
+      "rcept_no": "20261224000107",
+      "corp_name": "포스코퓨처엠",
+      "stock_code": "003670",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261224",
+      "flr_nm": "박정엽",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000107"
     },
     {
       "rcept_no": "20261224000083",
@@ -5989,18 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "로봇·자동화",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900194"
-    },
-    {
-      "rcept_no": "20261216900088",
-      "corp_name": "삼화네트웍스",
-      "stock_code": "046390",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "삼화네트웍스",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900088"
     }
   ]
 }
