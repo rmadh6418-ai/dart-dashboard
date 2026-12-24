@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-23 20:31:12",
+  "updated_at": "2026-12-24 09:03:33",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261224800001",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261224",
+      "flr_nm": "SK하이닉스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001"
+    },
     {
       "rcept_no": "20261223900857",
       "corp_name": "차바이오텍",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "인터넷·게임·플랫폼",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801844"
-    },
-    {
-      "rcept_no": "20261216801843",
-      "corp_name": "SK",
-      "stock_code": "034730",
-      "report_nm": "[기재정정]금전대여결정(자회사의 주요경영사항)              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "SK",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801843"
     }
   ]
 }
