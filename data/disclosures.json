@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 09:30:52",
+  "updated_at": "2026-12-24 10:01:17",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,42 @@
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900064"
+    },
+    {
+      "rcept_no": "20261224800073",
+      "corp_name": "대우건설",
+      "stock_code": "047040",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261224",
+      "flr_nm": "대우건설",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800073"
+    },
+    {
+      "rcept_no": "20261224800071",
+      "corp_name": "금양",
+      "stock_code": "001570",
+      "report_nm": "[기재정정]타법인주식및출자증권취득결정              ",
+      "rcept_dt": "20261224",
+      "flr_nm": "금양",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800071"
+    },
+    {
+      "rcept_no": "20261224800067",
+      "corp_name": "대원제약",
+      "stock_code": "003220",
+      "report_nm": "투자판단관련주요경영사항              (파도원정(DW4421) 식품의약품안전처 국내 품목허가 신청)",
+      "rcept_dt": "20261224",
+      "flr_nm": "대원제약",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800067"
     },
     {
       "rcept_no": "20261224800058",
@@ -5965,42 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801891"
-    },
-    {
-      "rcept_no": "20261216801876",
-      "corp_name": "HD현대마린솔루션",
-      "stock_code": "443060",
-      "report_nm": "타법인주식및출자증권취득결정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "HD현대마린솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801876"
-    },
-    {
-      "rcept_no": "20261216801869",
-      "corp_name": "DB하이텍",
-      "stock_code": "000990",
-      "report_nm": "[기재정정]유형자산취득결정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "DB하이텍",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801869"
-    },
-    {
-      "rcept_no": "20261216801865",
-      "corp_name": "HD현대마린솔루션",
-      "stock_code": "443060",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "HD현대마린솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801865"
     }
   ]
 }
