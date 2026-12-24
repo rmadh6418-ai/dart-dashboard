@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 10:01:17",
+  "updated_at": "2026-12-24 10:33:47",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,30 @@
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900064"
+    },
+    {
+      "rcept_no": "20261224800102",
+      "corp_name": "에코프로머티",
+      "stock_code": "450080",
+      "report_nm": "최대주주등소유주식변동신고서              ",
+      "rcept_dt": "20261224",
+      "flr_nm": "에코프로머티",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800102"
+    },
+    {
+      "rcept_no": "20261224800094",
+      "corp_name": "DL이앤씨",
+      "stock_code": "375500",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261224",
+      "flr_nm": "DL이앤씨",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800094"
     },
     {
       "rcept_no": "20261224800073",
@@ -73,6 +97,30 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001"
+    },
+    {
+      "rcept_no": "20261224000083",
+      "corp_name": "에코프로머티",
+      "stock_code": "450080",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261224",
+      "flr_nm": "에코프로",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000083"
+    },
+    {
+      "rcept_no": "20261224000075",
+      "corp_name": "에코프로머티",
+      "stock_code": "450080",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261224",
+      "flr_nm": "이종철",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000075"
     },
     {
       "rcept_no": "20261223900857",
@@ -5953,54 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "엔터·미디어",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900088"
-    },
-    {
-      "rcept_no": "20261216900049",
-      "corp_name": "로보스타",
-      "stock_code": "090360",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "로보스타",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "로봇·자동화",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900049"
-    },
-    {
-      "rcept_no": "20261216801930",
-      "corp_name": "삼성바이오로직스",
-      "stock_code": "207940",
-      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "삼성바이오로직스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801930"
-    },
-    {
-      "rcept_no": "20261216801896",
-      "corp_name": "HD현대마린솔루션",
-      "stock_code": "443060",
-      "report_nm": "타인에대한채무보증결정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "HD현대마린솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801896"
-    },
-    {
-      "rcept_no": "20261216801891",
-      "corp_name": "HD현대마린솔루션",
-      "stock_code": "443060",
-      "report_nm": "유상증자결정(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "HD현대마린솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801891"
     }
   ]
 }
