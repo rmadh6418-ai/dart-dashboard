@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:01:17",
+  "updated_at": "2026-12-24 13:31:13",
   "total_count": 500,
   "disclosures": [
     {
@@ -25,6 +25,42 @@
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900064"
+    },
+    {
+      "rcept_no": "20261224800222",
+      "corp_name": "신한지주",
+      "stock_code": "055550",
+      "report_nm": "기업설명회(IR)개최(안내공시)              ",
+      "rcept_dt": "20261224",
+      "flr_nm": "신한지주",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800222"
+    },
+    {
+      "rcept_no": "20261224800218",
+      "corp_name": "신한지주",
+      "stock_code": "055550",
+      "report_nm": "단기차입금증가결정(자회사의 주요경영사항)              ",
+      "rcept_dt": "20261224",
+      "flr_nm": "신한지주",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800218"
+    },
+    {
+      "rcept_no": "20261224800215",
+      "corp_name": "KB금융",
+      "stock_code": "105560",
+      "report_nm": "기업설명회(IR)개최(안내공시)              ",
+      "rcept_dt": "20261224",
+      "flr_nm": "KB금융",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "금융·지주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800215"
     },
     {
       "rcept_no": "20261224800102",
@@ -5965,42 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900393"
-    },
-    {
-      "rcept_no": "20261216900372",
-      "corp_name": "에코프로에이치엔",
-      "stock_code": "383310",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "에코프로에이치엔",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900372"
-    },
-    {
-      "rcept_no": "20261216900355",
-      "corp_name": "실리콘투",
-      "stock_code": "257720",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "실리콘투",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "미용의료·화장품",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900355"
-    },
-    {
-      "rcept_no": "20261216900231",
-      "corp_name": "새빗켐",
-      "stock_code": "107600",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_dt": "20261216",
-      "flr_nm": "새빗켐",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "이차전지·소재",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900231"
     }
   ]
 }
