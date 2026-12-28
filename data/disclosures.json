@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:31:10",
+  "updated_at": "2026-12-28 11:35:41",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,18 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900043"
+    },
+    {
+      "rcept_no": "20261228800183",
+      "corp_name": "DL이앤씨",
+      "stock_code": "375500",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261228",
+      "flr_nm": "DL이앤씨",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800183"
     },
     {
       "rcept_no": "20261228800154",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "자동차·운송장비",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022"
-    },
-    {
-      "rcept_no": "20261217900363",
-      "corp_name": "디어유",
-      "stock_code": "376300",
-      "report_nm": "임시주주총회결과              ",
-      "rcept_dt": "20261217",
-      "flr_nm": "디어유",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900363"
     }
   ]
 }
