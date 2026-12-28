@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:00:59",
+  "updated_at": "2026-12-28 11:31:10",
   "total_count": 500,
   "disclosures": [
     {
@@ -49,6 +49,66 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800027"
+    },
+    {
+      "rcept_no": "20261228000160",
+      "corp_name": "LG디스플레이",
+      "stock_code": "034220",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261228",
+      "flr_nm": "이후각",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000160"
+    },
+    {
+      "rcept_no": "20261228000158",
+      "corp_name": "한화투자증권",
+      "stock_code": "003530",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261228",
+      "flr_nm": "한화투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000158"
+    },
+    {
+      "rcept_no": "20261228000151",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261228",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000151"
+    },
+    {
+      "rcept_no": "20261228000148",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261228",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000148"
+    },
+    {
+      "rcept_no": "20261228000145",
+      "corp_name": "NH투자증권",
+      "stock_code": "005940",
+      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261228",
+      "flr_nm": "NH투자증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000145"
     },
     {
       "rcept_no": "20261228000136",
@@ -5941,66 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "엔터·미디어",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900363"
-    },
-    {
-      "rcept_no": "20261217900259",
-      "corp_name": "지투지바이오",
-      "stock_code": "456160",
-      "report_nm": "투자판단관련주요경영사항              (장기지속형 치매치료제(donepezil)GB5001의 유럽 라이선스 계약체결)",
-      "rcept_dt": "20261217",
-      "flr_nm": "지투지바이오",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900259"
-    },
-    {
-      "rcept_no": "20261217900104",
-      "corp_name": "HK이노엔",
-      "stock_code": "195940",
-      "report_nm": "투자판단관련주요경영사항              (케이캡(tegoprazan) 유럽 기술수출 계약 체결)",
-      "rcept_dt": "20261217",
-      "flr_nm": "HK이노엔",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
-    },
-    {
-      "rcept_no": "20261217800854",
-      "corp_name": "HD현대마린솔루션",
-      "stock_code": "443060",
-      "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
-      "rcept_dt": "20261217",
-      "flr_nm": "HD현대마린솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800854"
-    },
-    {
-      "rcept_no": "20261217800822",
-      "corp_name": "현대건설",
-      "stock_code": "000720",
-      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261217",
-      "flr_nm": "현대건설",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "건설·시공",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800822"
-    },
-    {
-      "rcept_no": "20261217800724",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-      "rcept_dt": "20261217",
-      "flr_nm": "SK하이닉스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800724"
     }
   ]
 }
