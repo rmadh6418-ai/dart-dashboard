@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 09:31:17",
+  "updated_at": "2026-12-28 10:01:19",
   "total_count": 500,
   "disclosures": [
     {
@@ -37,6 +37,30 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800027"
+    },
+    {
+      "rcept_no": "20261228000063",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261228",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000063"
+    },
+    {
+      "rcept_no": "20261228000052",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+      "rcept_dt": "20261228",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000052"
     },
     {
       "rcept_no": "20261224900860",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800646"
-    },
-    {
-      "rcept_no": "20261217800635",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "최대주주등소유주식변동신고서              ",
-      "rcept_dt": "20261217",
-      "flr_nm": "대신증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800635"
-    },
-    {
-      "rcept_no": "20261217800517",
-      "corp_name": "JB금융지주",
-      "stock_code": "175330",
-      "report_nm": "현금ㆍ현물배당결정(자회사의 주요경영사항)              ",
-      "rcept_dt": "20261217",
-      "flr_nm": "JB금융지주",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800517"
     }
   ]
 }
