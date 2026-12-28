@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 12:01:07",
+  "updated_at": "2026-12-28 12:30:51",
   "total_count": 500,
   "disclosures": [
     {
@@ -61,6 +61,30 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800027"
+    },
+    {
+      "rcept_no": "20261228000182",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261228",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000182"
+    },
+    {
+      "rcept_no": "20261228000181",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261228",
+      "flr_nm": "김경륜",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181"
     },
     {
       "rcept_no": "20261228000160",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000036"
-    },
-    {
-      "rcept_no": "20261218000031",
-      "corp_name": "와이지엔터테인먼트",
-      "stock_code": "122870",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261218",
-      "flr_nm": "양현석",
-      "rm": "",
-      "market": "KOSDAQ 150",
-      "sector": "엔터·미디어",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000031"
-    },
-    {
-      "rcept_no": "20261218000022",
-      "corp_name": "현대모비스",
-      "stock_code": "012330",
-      "report_nm": "[기재정정]주요사항보고서(회사분할결정)",
-      "rcept_dt": "20261218",
-      "flr_nm": "현대모비스",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022"
     }
   ]
 }
