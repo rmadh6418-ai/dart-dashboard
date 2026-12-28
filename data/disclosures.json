@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-28 09:01:17",
+  "updated_at": "2026-12-28 09:31:17",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261228900043",
+      "corp_name": "ISC",
+      "stock_code": "095340",
+      "report_nm": "[기재정정]연결재무제표기준영업실적등에대한전망(공정공시)              ",
+      "rcept_dt": "20261228",
+      "flr_nm": "ISC",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900043"
+    },
+    {
+      "rcept_no": "20261228800075",
+      "corp_name": "한미반도체",
+      "stock_code": "042700",
+      "report_nm": "기업설명회(IR)개최(안내공시)              ",
+      "rcept_dt": "20261228",
+      "flr_nm": "한미반도체",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "전기·전자(반도체/IT)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800075"
+    },
     {
       "rcept_no": "20261228800027",
       "corp_name": "현대로템",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800517"
-    },
-    {
-      "rcept_no": "20261217800512",
-      "corp_name": "JB금융지주",
-      "stock_code": "175330",
-      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
-      "rcept_dt": "20261217",
-      "flr_nm": "JB금융지주",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800512"
-    },
-    {
-      "rcept_no": "20261217800476",
-      "corp_name": "LG에너지솔루션",
-      "stock_code": "373220",
-      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261217",
-      "flr_nm": "LG에너지솔루션",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "이차전지·배터리",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800476"
     }
   ]
 }
