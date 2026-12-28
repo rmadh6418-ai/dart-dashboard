@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27 19:53:48",
+  "updated_at": "2026-12-28 09:01:17",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261228800027",
+      "corp_name": "현대로템",
+      "stock_code": "064350",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261228",
+      "flr_nm": "현대로템",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800027"
+    },
     {
       "rcept_no": "20261224900860",
       "corp_name": "리가켐바이오",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "이차전지·배터리",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800476"
-    },
-    {
-      "rcept_no": "20261217800431",
-      "corp_name": "키움증권",
-      "stock_code": "039490",
-      "report_nm": "현금ㆍ현물배당결정              ",
-      "rcept_dt": "20261217",
-      "flr_nm": "키움증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800431"
     }
   ]
 }
