@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 17:31:09",
+  "updated_at": "2026-12-28 18:01:08",
   "total_count": 500,
   "disclosures": [
     {
@@ -97,6 +97,30 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900043"
+    },
+    {
+      "rcept_no": "20261228800779",
+      "corp_name": "유한양행",
+      "stock_code": "000100",
+      "report_nm": "투자판단관련주요경영사항              ",
+      "rcept_dt": "20261228",
+      "flr_nm": "유한양행",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800779"
+    },
+    {
+      "rcept_no": "20261228800750",
+      "corp_name": "한화오션",
+      "stock_code": "042660",
+      "report_nm": "생산중단              ",
+      "rcept_dt": "20261228",
+      "flr_nm": "한화오션",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "조선·해운·중공업",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800750"
     },
     {
       "rcept_no": "20261228800718",
@@ -289,6 +313,54 @@
       "market": "KOSPI 200",
       "sector": "방위산업·우주항공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800027"
+    },
+    {
+      "rcept_no": "20261228000565",
+      "corp_name": "디케이락",
+      "stock_code": "105740",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261228",
+      "flr_nm": "노은식",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "피팅·배관기자재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000565"
+    },
+    {
+      "rcept_no": "20261228000554",
+      "corp_name": "원익IPS",
+      "stock_code": "240810",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261228",
+      "flr_nm": "원익홀딩스",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "반도체 소부장",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000554"
+    },
+    {
+      "rcept_no": "20261228000551",
+      "corp_name": "디케이락",
+      "stock_code": "105740",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261228",
+      "flr_nm": "김현수",
+      "rm": "",
+      "market": "KOSDAQ 150",
+      "sector": "피팅·배관기자재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000551"
+    },
+    {
+      "rcept_no": "20261228000536",
+      "corp_name": "엘앤에프",
+      "stock_code": "066970",
+      "report_nm": "[첨부정정]주요사항보고서(전환사채권발행결정)",
+      "rcept_dt": "20261228",
+      "flr_nm": "엘앤에프",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "이차전지·배터리",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000536"
     },
     {
       "rcept_no": "20261228000519",
@@ -5929,78 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000489"
-    },
-    {
-      "rcept_no": "20261218000460",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "rcept_dt": "20261218",
-      "flr_nm": "삼성물산",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460"
-    },
-    {
-      "rcept_no": "20261218000456",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261218",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000456"
-    },
-    {
-      "rcept_no": "20261218000450",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261218",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000450"
-    },
-    {
-      "rcept_no": "20261218000441",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "일괄신고추가서류(기타파생결합사채)",
-      "rcept_dt": "20261218",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000441"
-    },
-    {
-      "rcept_no": "20261218000440",
-      "corp_name": "대신증권",
-      "stock_code": "003540",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261218",
-      "flr_nm": "대신증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000440"
-    },
-    {
-      "rcept_no": "20261218000438",
-      "corp_name": "삼성증권",
-      "stock_code": "016360",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261218",
-      "flr_nm": "삼성증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000438"
     }
   ]
 }
