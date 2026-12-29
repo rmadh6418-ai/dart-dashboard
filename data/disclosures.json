@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-29 19:01:00",
+  "updated_at": "2026-12-29 19:30:51",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261229901111",
+      "corp_name": "엔켐",
+      "stock_code": "348370",
+      "report_nm": "[기재정정]타인에대한채무보증결정              ",
+      "rcept_dt": "20261229",
+      "flr_nm": "엔켐",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "이차전지·소재",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901111"
+    },
     {
       "rcept_no": "20261229901070",
       "corp_name": "오스코텍",
@@ -5989,18 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900510"
-    },
-    {
-      "rcept_no": "20261221900459",
-      "corp_name": "셀트리온제약",
-      "stock_code": "068760",
-      "report_nm": "현금ㆍ현물배당결정              ",
-      "rcept_dt": "20261221",
-      "flr_nm": "셀트리온제약",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900459"
     }
   ]
 }
