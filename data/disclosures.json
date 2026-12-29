@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 18:01:01",
+  "updated_at": "2026-12-29 18:33:29",
   "total_count": 500,
   "disclosures": [
     {
@@ -169,6 +169,18 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900251"
+    },
+    {
+      "rcept_no": "20261229801087",
+      "corp_name": "DL이앤씨",
+      "stock_code": "375500",
+      "report_nm": "유형자산취득결정(종속회사의주요경영사항)              ",
+      "rcept_dt": "20261229",
+      "flr_nm": "DL이앤씨",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "건설·시공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801087"
     },
     {
       "rcept_no": "20261229801039",
@@ -5989,18 +6001,6 @@
       "market": "KOSDAQ 150",
       "sector": "제약·바이오",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900459"
-    },
-    {
-      "rcept_no": "20261221900434",
-      "corp_name": "리가켐바이오",
-      "stock_code": "141080",
-      "report_nm": "투자판단관련주요경영사항(임상시험계획승인신청)              (BCMA 항체약물 접합체 (ADC) LCB43의 제 1a/1b상 임상시험의 미국 임상시험계획(IND) 승인 신청)",
-      "rcept_dt": "20261221",
-      "flr_nm": "리가켐바이오",
-      "rm": "코",
-      "market": "KOSDAQ 150",
-      "sector": "제약·바이오",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900434"
     }
   ]
 }
