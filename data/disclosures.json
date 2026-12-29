@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-29 09:31:11",
+  "updated_at": "2026-12-29 10:31:16",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261229000046",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "투자설명서(일괄신고)",
+      "rcept_dt": "20261229",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000046"
+    },
     {
       "rcept_no": "20261229000032",
       "corp_name": "미래에셋증권",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "건설·시공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800151"
-    },
-    {
-      "rcept_no": "20261218800130",
-      "corp_name": "삼성물산",
-      "stock_code": "028260",
-      "report_nm": "단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261218",
-      "flr_nm": "삼성물산",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "금융·지주",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800130"
     }
   ]
 }
