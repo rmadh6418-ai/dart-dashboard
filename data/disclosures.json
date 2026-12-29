@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-29 12:01:22",
+  "updated_at": "2026-12-29 13:01:14",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261229900251",
+      "corp_name": "올릭스",
+      "stock_code": "226950",
+      "report_nm": "증권발행결과(자율공시)              ",
+      "rcept_dt": "20261229",
+      "flr_nm": "올릭스",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900251"
+    },
     {
       "rcept_no": "20261229800191",
       "corp_name": "한국항공우주",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "조선·해운·중공업",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800383"
-    },
-    {
-      "rcept_no": "20261218800375",
-      "corp_name": "HD현대중공업",
-      "stock_code": "329180",
-      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "rcept_dt": "20261218",
-      "flr_nm": "HD현대중공업",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "조선·해운·중공업",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375"
     }
   ]
 }
