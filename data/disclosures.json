@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 13:31:17",
+  "updated_at": "2026-12-30 14:01:22",
   "total_count": 500,
   "disclosures": [
     {
@@ -13,6 +13,18 @@
       "market": "KOSDAQ 150",
       "sector": "이차전지·소재",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900142"
+    },
+    {
+      "rcept_no": "20261230800401",
+      "corp_name": "대신증권",
+      "stock_code": "003540",
+      "report_nm": "최대주주등소유주식변동신고서              ",
+      "rcept_dt": "20261230",
+      "flr_nm": "대신증권",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800401"
     },
     {
       "rcept_no": "20261230800280",
@@ -97,6 +109,42 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800003"
+    },
+    {
+      "rcept_no": "20261230000466",
+      "corp_name": "동국제강",
+      "stock_code": "460860",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_dt": "20261230",
+      "flr_nm": "동국홀딩스",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "철강·금속",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000466"
+    },
+    {
+      "rcept_no": "20261230000446",
+      "corp_name": "한화손해보험",
+      "stock_code": "000370",
+      "report_nm": "특수관계인과의내부거래",
+      "rcept_dt": "20261230",
+      "flr_nm": "한화손해보험",
+      "rm": "공",
+      "market": "KOSPI 200",
+      "sector": "손해보험",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000446"
+    },
+    {
+      "rcept_no": "20261230000430",
+      "corp_name": "키움증권",
+      "stock_code": "039490",
+      "report_nm": "증권발행실적보고서",
+      "rcept_dt": "20261230",
+      "flr_nm": "키움증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000430"
     },
     {
       "rcept_no": "20261230000427",
@@ -5953,54 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "전기·전자(반도체/IT)",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000456"
-    },
-    {
-      "rcept_no": "20261222000452",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcept_dt": "20261222",
-      "flr_nm": "SK하이닉스",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452"
-    },
-    {
-      "rcept_no": "20261222000445",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcept_dt": "20261222",
-      "flr_nm": "SK하이닉스",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445"
-    },
-    {
-      "rcept_no": "20261222000439",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "증권발행실적보고서",
-      "rcept_dt": "20261222",
-      "flr_nm": "현대차증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000439"
-    },
-    {
-      "rcept_no": "20261222000434",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcept_dt": "20261222",
-      "flr_nm": "SK하이닉스",
-      "rm": "공",
-      "market": "KOSPI 200",
-      "sector": "전기·전자(반도체/IT)",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434"
     }
   ]
 }
