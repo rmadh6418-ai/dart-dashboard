@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-30 09:01:22",
+  "updated_at": "2026-12-30 09:33:25",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261230800073",
+      "corp_name": "한화시스템",
+      "stock_code": "272210",
+      "report_nm": "단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261230",
+      "flr_nm": "한화시스템",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "방위산업·우주항공",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800073"
+    },
     {
       "rcept_no": "20261230800003",
       "corp_name": "삼성물산",
@@ -13,6 +25,18 @@
       "market": "KOSPI 200",
       "sector": "금융·지주",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800003"
+    },
+    {
+      "rcept_no": "20261230000108",
+      "corp_name": "미래에셋증권",
+      "stock_code": "006800",
+      "report_nm": "일괄신고추가서류(파생결합증권-주가연계증권)",
+      "rcept_dt": "20261230",
+      "flr_nm": "미래에셋증권",
+      "rm": "",
+      "market": "KOSPI 200",
+      "sector": "증권사",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000108"
     },
     {
       "rcept_no": "20261230000017",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000160"
-    },
-    {
-      "rcept_no": "20261222000152",
-      "corp_name": "삼성증권",
-      "stock_code": "016360",
-      "report_nm": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "rcept_dt": "20261222",
-      "flr_nm": "삼성증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000152"
-    },
-    {
-      "rcept_no": "20261222000145",
-      "corp_name": "한화투자증권",
-      "stock_code": "003530",
-      "report_nm": "투자설명서(일괄신고)",
-      "rcept_dt": "20261222",
-      "flr_nm": "한화투자증권",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000145"
     }
   ]
 }
