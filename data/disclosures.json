@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31 11:30:56",
+  "updated_at": "2026-12-31 12:01:28",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261231900234",
+      "corp_name": "티로보틱스",
+      "stock_code": "117730",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261231",
+      "flr_nm": "티로보틱스",
+      "rm": "코",
+      "market": "KOSDAQ 150",
+      "sector": "로봇·자동화",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900234"
+    },
     {
       "rcept_no": "20261231900082",
       "corp_name": "씨엠티엑스",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "건설·시공",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800872"
-    },
-    {
-      "rcept_no": "20261223800755",
-      "corp_name": "SK증권",
-      "stock_code": "001510",
-      "report_nm": "단기차입금증가결정              ",
-      "rcept_dt": "20261223",
-      "flr_nm": "SK증권",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800755"
     }
   ]
 }
