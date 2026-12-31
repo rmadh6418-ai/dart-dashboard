@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 16:31:15",
+  "updated_at": "2026-12-31 17:01:03",
   "total_count": 500,
   "disclosures": [
     {
@@ -49,6 +49,30 @@
       "market": "KOSDAQ 150",
       "sector": "반도체 소부장",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900082"
+    },
+    {
+      "rcept_no": "20261231800749",
+      "corp_name": "삼성바이오로직스",
+      "stock_code": "207940",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "rcept_dt": "20261231",
+      "flr_nm": "삼성바이오로직스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800749"
+    },
+    {
+      "rcept_no": "20261231800735",
+      "corp_name": "삼성바이오로직스",
+      "stock_code": "207940",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+      "rcept_dt": "20261231",
+      "flr_nm": "삼성바이오로직스",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "제약·바이오",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800735"
     },
     {
       "rcept_no": "20261231800668",
@@ -5977,30 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "증권사",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000499"
-    },
-    {
-      "rcept_no": "20261224000491",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261224",
-      "flr_nm": "김재정",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000491"
-    },
-    {
-      "rcept_no": "20261224000486",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261224",
-      "flr_nm": "안지훈",
-      "rm": "",
-      "market": "KOSPI 200",
-      "sector": "증권사",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000486"
     }
   ]
 }
