@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 18:30:53",
+  "updated_at": "2026-12-31 19:01:22",
   "total_count": 500,
   "disclosures": [
     {
@@ -690,7 +690,7 @@
       "rcept_no": "20261231000345",
       "corp_name": "한전기술",
       "stock_code": "052690",
-      "report_nm": "주주총회소집공고(정기)",
+      "report_nm": "주주총회소집공고",
       "rcept_dt": "20261231",
       "flr_nm": "한전기술",
       "rm": "",
