@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31 10:00:56",
+  "updated_at": "2026-12-31 10:31:14",
   "total_count": 500,
   "disclosures": [
+    {
+      "rcept_no": "20261231800068",
+      "corp_name": "삼성생명",
+      "stock_code": "032830",
+      "report_nm": "풍문또는보도에대한해명(미확정)              ",
+      "rcept_dt": "20261231",
+      "flr_nm": "삼성생명",
+      "rm": "유",
+      "market": "KOSPI 200",
+      "sector": "손해보험",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800068"
+    },
     {
       "rcept_no": "20261231800036",
       "corp_name": "한국가스공사",
@@ -5989,18 +6001,6 @@
       "market": "KOSPI 200",
       "sector": "원전·전력인프라",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800514"
-    },
-    {
-      "rcept_no": "20261223800412",
-      "corp_name": "현대글로비스",
-      "stock_code": "086280",
-      "report_nm": "최대주주등소유주식변동신고서              ",
-      "rcept_dt": "20261223",
-      "flr_nm": "현대글로비스",
-      "rm": "유",
-      "market": "KOSPI 200",
-      "sector": "자동차·운송장비",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800412"
     }
   ]
 }
